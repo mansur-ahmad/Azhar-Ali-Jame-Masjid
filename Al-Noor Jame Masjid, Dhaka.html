@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+   <title>Azhar Ali Jame Masjid, Dhaka</title>
+   <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Fraunces:wght@500;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+   <style>
+      :root {
+         --bg: #F4EFE6;
+         --surface: #FFFDF9;
+         --ink: #142328;
+         --muted: #52656B;
+         --line: #D8CCB6;
+         --teal: #0B4F57;
+         --gold: #A8761E;
+         --hero-bg: linear-gradient(180deg, #E9E0CE, #DDD1B8);
+         --hero-ink: #142328;
+         --hero-muted: #495B61;
+         --hero-pill: rgba(11, 79, 87, .08);
+         --hero-border: rgba(168, 118, 30, .45);
+         --moon-cut: #E4DAC5;
+         --ayah-bg: radial-gradient(ellipse at 50% 0, #FFF6DF, #E6DAC2 75%);
+         --ayah-ink: #142328;
+         --ayah-ar: #9A6914;
+         --ayah-muted: #55666C;
+         --zres-bg: #E8DEC8;
+         --zres-ink: #142328;
+         --zres-gold: #9A6914;
+         --foot-bg: #E3D8C2;
+         --foot-ink: #3E5056;
+         --shadow-soft: 0 10px 24px -14px rgba(20, 35, 40, .22);
+         box-sizing: border-box;
+         padding-top: env(safe-area-inset-top, 0px);
+         padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+
+      @media (prefers-color-scheme:dark) {
+         :root:not([data-theme="light"]) {
+            --bg: #07131A;
+            --surface: #0D202B;
+            --ink: #EAF1F5;
+            --muted: #95AAB5;
+            --line: #1D3847;
+            --teal: #4EC3D1;
+            --gold: #E5B857;
+            --hero-bg: linear-gradient(180deg, #081A24, #040E14);
+            --hero-ink: #F2F6F8;
+            --hero-muted: #9EB4C0;
+            --hero-pill: rgba(255, 255, 255, .07);
+            --hero-border: rgba(229, 184, 87, .42);
+            --moon-cut: #081A24;
+            --ayah-bg: radial-gradient(ellipse at 50% 0, #123847, #06131B 75%);
+            --ayah-ink: #F2F6F8;
+            --ayah-ar: #F3CE76;
+            --ayah-muted: #A8BEC9;
+            --zres-bg: #091922;
+            --zres-ink: #F2F6F8;
+            --zres-gold: #F3CE76;
+            --foot-bg: #050F15;
+            --foot-ink: #8FA6B2;
+            --shadow-soft: 0 14px 28px -14px rgba(0, 0, 0, .65);
+         }
+      }
+
+      :root[data-theme="dark"] {
+         --bg: #07131A;
+         --surface: #0D202B;
+         --ink: #EAF1F5;
+         --muted: #95AAB5;
+         --line: #1D3847;
+         --teal: #4EC3D1;
+         --gold: #E5B857;
+         --hero-bg: linear-gradient(180deg, #081A24, #040E14);
+         --hero-ink: #F2F6F8;
+         --hero-muted: #9EB4C0;
+         --hero-pill: rgba(255, 255, 255, .07);
+         --hero-border: rgba(229, 184, 87, .42);
+         --moon-cut: #081A24;
+         --ayah-bg: radial-gradient(ellipse at 50% 0, #123847, #06131B 75%);
+         --ayah-ink: #F2F6F8;
+         --ayah-ar: #F3CE76;
+         --ayah-muted: #A8BEC9;
+         --zres-bg: #091922;
+         --zres-ink: #F2F6F8;
+         --zres-gold: #F3CE76;
+         --foot-bg: #050F15;
+         --foot-ink: #8FA6B2;
+         --shadow-soft: 0 14px 28px -14px rgba(0, 0, 0, .65);
+      }
+
+      :root[data-theme="light"] {
+         --bg: #F4EFE6;
+         --surface: #FFFDF9;
+         --ink: #142328;
+         --muted: #52656B;
+         --line: #D8CCB6;
+         --teal: #0B4F57;
+         --gold: #A8761E;
+         --hero-bg: linear-gradient(180deg, #E9E0CE, #DDD1B8);
+         --hero-ink: #142328;
+         --hero-muted: #495B61;
+         --hero-pill: rgba(11, 79, 87, .08);
+         --hero-border: rgba(168, 118, 30, .45);
+         --moon-cut: #E4DAC5;
+         --ayah-bg: radial-gradient(ellipse at 50% 0, #FFF6DF, #E6DAC2 75%);
+         --ayah-ink: #142328;
+         --ayah-ar: #9A6914;
+         --ayah-muted: #55666C;
+         --zres-bg: #E8DEC8;
+         --zres-ink: #142328;
+         --zres-gold: #9A6914;
+         --foot-bg: #E3D8C2;
+         --foot-ink: #3E5056;
+         --shadow-soft: 0 10px 24px -14px rgba(20, 35, 40, .22);
+      }
+
+      html {
+         scroll-padding-top: env(safe-area-inset-top, 0px);
+         scroll-behavior: smooth
+      }
+
+      *,
+      *::before,
+      *::after {
+         box-sizing: inherit
+      }
+
+      body {
+         margin: 0;
+         background: var(--bg);
+         color: var(--ink);
+         font: 400 17px/1.7 "Hind Siliguri", system-ui, sans-serif;
+         transition: background-color .3s ease, color .3s ease;
+      }
+
+      :focus-visible {
+         outline: 3px solid var(--gold);
+         outline-offset: 3px
+      }
+
+      a {
+         color: inherit
+      }
+
+      .wrap {
+         max-width: 1040px;
+         margin: 0 auto;
+         padding: 0 24px
+      }
+
+      h1,
+      h2,
+      h3 {
+         font-family: Fraunces, "Hind Siliguri", Georgia, serif;
+         margin: 0;
+         line-height: 1.2
+      }
+
+      .ar {
+         font-family: Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif;
+         direction: rtl
+      }
+
+      .hero {
+         position: relative;
+         background: var(--hero-bg);
+         color: var(--hero-ink);
+         overflow: hidden;
+         text-align: center;
+         transition: background .35s ease, color .35s ease;
+      }
+
+      .hero>svg.pat {
+         position: absolute;
+         top: 0;
+         left: 0;
+         width: calc(100% + 64px);
+         height: calc(100% + 64px);
+         opacity: .55;
+         animation: drift 30s linear infinite
+      }
+
+      @keyframes drift {
+         to {
+            transform: translate(-64px, -64px)
+         }
+      }
+
+      .glow {
+         position: absolute;
+         left: 50%;
+         top: 40%;
+         width: 760px;
+         height: 760px;
+         max-width: 150vw;
+         transform: translate(-50%, -50%);
+         background: radial-gradient(circle, rgba(229, 184, 87, .22), transparent 62%);
+         animation: breathe 7s ease-in-out infinite;
+         pointer-events: none
+      }
+
+      @keyframes breathe {
+
+         0%,
+         100% {
+            opacity: .5;
+            transform: translate(-50%, -50%) scale(.92)
+         }
+
+         50% {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1.08)
+         }
+      }
+
+      .sparks {
+         position: absolute;
+         inset: 0;
+         pointer-events: none;
+         overflow: hidden
+      }
+
+      .sparks i {
+         position: absolute;
+         bottom: -12px;
+         width: var(--s, 4px);
+         height: var(--s, 4px);
+         border-radius: 50%;
+         background: var(--gold);
+         box-shadow: 0 0 10px 2px rgba(229, 184, 87, .5);
+         opacity: 0;
+         animation: up 12s linear infinite
+      }
+
+      @keyframes up {
+         0% {
+            transform: translate(0, 0);
+            opacity: 0
+         }
+
+         10% {
+            opacity: .9
+         }
+
+         90% {
+            opacity: .5
+         }
+
+         100% {
+            transform: translate(28px, -640px);
+            opacity: 0
+         }
+      }
+
+      .stars circle {
+         animation: tw 3s ease-in-out infinite
+      }
+
+      .stars circle:nth-child(2) {
+         animation-delay: .6s
+      }
+
+      .stars circle:nth-child(3) {
+         animation-delay: 1.1s
+      }
+
+      .stars circle:nth-child(4) {
+         animation-delay: 1.7s
+      }
+
+      .stars circle:nth-child(5) {
+         animation-delay: 2.2s
+      }
+
+      @keyframes tw {
+
+         0%,
+         100% {
+            opacity: .25
+         }
+
+         50% {
+            opacity: 1
+         }
+      }
+
+      .moon {
+         animation: moonglow 6s ease-in-out infinite
+      }
+
+      @keyframes moonglow {
+
+         0%,
+         100% {
+            filter: drop-shadow(0 0 4px rgba(229, 184, 87, .4))
+         }
+
+         50% {
+            filter: drop-shadow(0 0 16px rgba(229, 184, 87, .85))
+         }
+      }
+
+      .hero .in {
+         position: relative;
+         padding: 20px 0 0
+      }
+
+      .top {
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         padding-bottom: 10px;
+         gap: 12px;
+         flex-wrap: wrap
+      }
+
+      .brand {
+         font: 700 19px Fraunces, "Hind Siliguri", serif;
+         text-decoration: none;
+         color: var(--hero-ink)
+      }
+
+      .top nav {
+         display: flex;
+         gap: 16px;
+         align-items: center;
+         flex-wrap: wrap
+      }
+
+      .top nav a {
+         text-decoration: none;
+         color: var(--hero-muted);
+         font-weight: 500;
+         font-size: 15px;
+         position: relative
+      }
+
+      .top nav a:hover {
+         color: var(--hero-ink)
+      }
+
+      .top nav a::after {
+         content: "";
+         position: absolute;
+         left: 0;
+         right: 0;
+         bottom: -3px;
+         height: 2px;
+         background: var(--gold);
+         transform: scaleX(0);
+         transition: transform .25s
+      }
+
+      .top nav a:hover::after {
+         transform: scaleX(1)
+      }
+
+      .ctrl-group {
+         display: flex;
+         gap: 8px;
+         align-items: center
+      }
+
+      .langbtn,
+      .themebtn,
+      .menubtn {
+         background: var(--hero-pill);
+         border: 1px solid var(--hero-border);
+         color: var(--hero-ink);
+         border-radius: 999px;
+         cursor: pointer;
+         font-family: inherit;
+         font-weight: 600;
+         transition: transform .2s, box-shadow .2s, background-color .25s, color .25s, border-color .25s;
+      }
+
+      .langbtn {
+         padding: 5px 14px;
+         font-size: 13px
+      }
+
+      .langbtn:hover,
+      .themebtn:hover,
+      .menubtn:hover {
+         background: var(--gold);
+         color: #14191C;
+         border-color: var(--gold)
+      }
+
+      .themebtn {
+         width: 36px;
+         height: 36px;
+         border-radius: 50%;
+         font-size: 16px;
+         display: grid;
+         place-items: center
+      }
+
+      .menubtn {
+         display: none;
+         padding: 5px 12px;
+         font-size: 13px
+      }
+
+      .notice-bar {
+         margin-top: 12px;
+         padding: 8px 16px;
+         border-radius: 12px;
+         background: var(--hero-pill);
+         border: 1px solid var(--hero-border);
+         color: var(--hero-ink);
+         font-size: 14px;
+      }
+
+      .notice-bar b {
+         color: var(--gold)
+      }
+
+      .bism {
+         font-size: clamp(46px, 9vw, 92px);
+         line-height: 1.5;
+         margin: 26px 0 4px;
+         background: linear-gradient(90deg, var(--gold), var(--teal), var(--gold));
+         background-size: 200% 100%;
+         -webkit-background-clip: text;
+         background-clip: text;
+         color: transparent;
+         animation: shine 9s linear infinite, riseIn 1.1s cubic-bezier(.2, .7, .2, 1) both;
+      }
+
+      @keyframes shine {
+         to {
+            background-position: 200% 0
+         }
+      }
+
+      .hero h1 {
+         font-size: clamp(34px, 6vw, 60px);
+         font-weight: 700;
+         letter-spacing: -.01em
+      }
+
+      .hero p.s {
+         max-width: 48ch;
+         margin: 14px auto 0;
+         color: var(--hero-muted);
+         font-size: 18px
+      }
+
+      .next {
+         display: inline-block;
+         margin: 24px 0 0;
+         padding: 10px 22px;
+         border: 1px solid var(--hero-border);
+         border-radius: 999px;
+         color: var(--hero-ink);
+         background: var(--hero-pill);
+      }
+
+      .next b {
+         color: var(--teal)
+      }
+
+      .mosque {
+         display: block;
+         width: 100%;
+         max-width: 760px;
+         margin: 28px auto 0;
+         height: auto
+      }
+
+      section {
+         padding: 64px 0
+      }
+
+      section h2 {
+         font-size: clamp(30px, 5vw, 44px);
+         font-weight: 700;
+         margin-bottom: 10px;
+         text-align: center
+      }
+
+      .sub {
+         color: var(--muted);
+         margin: 0 auto 32px;
+         max-width: 58ch;
+         text-align: center
+      }
+
+      .orn {
+         display: flex;
+         align-items: center;
+         gap: 14px;
+         max-width: 360px;
+         margin: 0 auto 14px;
+         color: var(--gold)
+      }
+
+      .orn::before,
+      .orn::after {
+         content: "";
+         flex: 1;
+         height: 1px;
+         background: linear-gradient(90deg, transparent, var(--gold))
+      }
+
+      .orn::after {
+         transform: scaleX(-1)
+      }
+
+      .orn svg {
+         width: 26px;
+         height: 26px;
+         animation: spin 16s linear infinite
+      }
+
+      @keyframes spin {
+         to {
+            transform: rotate(360deg)
+         }
+      }
+
+      .times {
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+         gap: 14px
+      }
+
+      .t {
+         background: var(--surface);
+         border: 1px solid var(--gold);
+         border-radius: 90px 90px 18px 18px;
+         padding: 34px 16px 22px;
+         text-align: center;
+         box-shadow: var(--shadow-soft);
+         transition: transform .25s, box-shadow .25s, background-color .25s, border-color .25s;
+      }
+
+      .t:hover {
+         transform: translateY(-5px);
+         box-shadow: 0 14px 28px -16px var(--gold)
+      }
+
+      .t .ar {
+         font-size: 30px;
+         color: var(--teal);
+         line-height: 1.3
+      }
+
+      .t h3 {
+         font-size: 18px;
+         font-weight: 600;
+         font-family: "Hind Siliguri", sans-serif
+      }
+
+      .t .bn {
+         color: var(--muted);
+         font-size: 14px
+      }
+
+      .t .tm {
+         font: 700 25px Fraunces, "Hind Siliguri", serif;
+         margin-top: 6px
+      }
+
+      .t.now {
+         background: var(--teal);
+         border-color: var(--teal);
+         color: #fff
+      }
+
+      .t.now .ar,
+      .t.now .bn {
+         color: #F5DC9B
+      }
+
+      .jumuah-box {
+         margin-top: 18px;
+         padding: 16px 20px;
+         border-radius: 16px;
+         background: var(--surface);
+         border: 1px dashed var(--gold);
+         box-shadow: var(--shadow-soft);
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         gap: 12px;
+         flex-wrap: wrap;
+         transition: background-color .25s, border-color .25s;
+      }
+
+      .jumuah-box b {
+         color: var(--teal)
+      }
+
+      .note {
+         font-size: 14px;
+         color: var(--muted);
+         margin-top: 14px;
+         text-align: center
+      }
+
+      .clockbox {
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         gap: 36px;
+         flex-wrap: wrap;
+         margin-bottom: 38px
+      }
+
+      .clk {
+         width: 220px;
+         height: 220px;
+         filter: drop-shadow(var(--shadow-soft))
+      }
+
+      .cinfo {
+         text-align: left
+      }
+
+      .dig {
+         font: 700 44px Fraunces, "Hind Siliguri", serif;
+         line-height: 1.1;
+         letter-spacing: .01em
+      }
+
+      .dt {
+         color: var(--muted);
+         margin: 8px 0
+      }
+
+      .cd {
+         color: var(--teal);
+         font-weight: 600;
+         font-size: 19px
+      }
+
+      @media (max-width:720px) {
+         .cinfo {
+            text-align: center
+         }
+      }
+
+      .ayah {
+         background: var(--ayah-bg);
+         color: var(--ayah-ink);
+         border: 1px solid var(--line);
+         box-shadow: var(--shadow-soft);
+         border-radius: 24px;
+         padding: 46px 28px;
+         text-align: center;
+         position: relative;
+         overflow: hidden;
+         transition: background .3s ease, color .3s ease, border-color .3s ease;
+      }
+
+      .ayah .ar {
+         font-size: clamp(34px, 6vw, 58px);
+         color: var(--ayah-ar);
+         line-height: 1.7
+      }
+
+      .ayah p {
+         margin: 10px auto 0;
+         max-width: 52ch;
+         font-size: 19px
+      }
+
+      .ayah small {
+         display: block;
+         margin-top: 12px;
+         color: var(--ayah-muted)
+      }
+
+      .ayah>* {
+         position: relative;
+         z-index: 1
+      }
+
+      .ayah::before {
+         content: "";
+         position: absolute;
+         inset: 12px;
+         border: 1px solid var(--hero-border);
+         border-radius: 16px;
+         pointer-events: none
+      }
+
+      .ayah::after {
+         content: "";
+         position: absolute;
+         inset: -64px;
+         background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23B8862B' stroke-opacity='.16'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+         animation: drift 28s linear infinite;
+         pointer-events: none
+      }
+
+      .grid {
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+         gap: 18px
+      }
+
+      .card {
+         background: var(--surface);
+         border: 1px solid var(--line);
+         border-top: 3px solid var(--gold);
+         box-shadow: var(--shadow-soft);
+         border-radius: 18px;
+         padding: 26px;
+         transition: transform .25s, box-shadow .25s, background-color .25s, border-color .25s;
+      }
+
+      .card:hover {
+         transform: translateY(-4px);
+         box-shadow: 0 16px 30px -18px var(--gold)
+      }
+
+      .card svg {
+         width: 46px;
+         height: 46px;
+         margin-bottom: 12px
+      }
+
+      .card h3 {
+         font-size: 21px;
+         margin-bottom: 6px
+      }
+
+      .card p {
+         margin: 0;
+         color: var(--muted);
+         font-size: 16px
+      }
+
+      .pillars {
+         display: flex;
+         flex-wrap: wrap;
+         gap: 10px;
+         margin-top: 24px
+      }
+
+      .pillars span {
+         border: 1px solid var(--gold);
+         background: var(--surface);
+         color: var(--ink);
+         border-radius: 999px;
+         padding: 6px 16px;
+         font-weight: 500
+      }
+
+      .visit {
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+         gap: 30px;
+         align-items: center
+      }
+
+      .visit h2,
+      .visit .sub {
+         text-align: left;
+         margin-left: 0
+      }
+
+      .btn {
+         display: inline-block;
+         margin-top: 16px;
+         padding: 12px 24px;
+         border-radius: 999px;
+         background: var(--gold);
+         color: #14191C;
+         font-weight: 600;
+         text-decoration: none;
+         position: relative;
+         overflow: hidden;
+         border: none;
+         cursor: pointer;
+         font-family: inherit
+      }
+
+      .btn:hover {
+         filter: brightness(1.06)
+      }
+
+      .btn.alt {
+         background: var(--surface);
+         border: 1px solid var(--gold);
+         color: var(--ink);
+         margin-left: 8px
+      }
+
+      .btn::after {
+         content: "";
+         position: absolute;
+         top: 0;
+         left: -60%;
+         width: 40%;
+         height: 100%;
+         background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent);
+         transform: skewX(-20deg);
+         animation: sweep 5s ease-in-out infinite
+      }
+
+      @keyframes sweep {
+
+         0%,
+         55% {
+            left: -60%
+         }
+
+         100% {
+            left: 140%
+         }
+      }
+
+      footer {
+         background: var(--foot-bg);
+         color: var(--foot-ink);
+         border-top: 1px solid var(--line);
+         text-align: center;
+         padding: 34px 24px 44px;
+         transition: background-color .3s ease, color .3s ease, border-color .3s ease;
+      }
+
+      footer .ar {
+         font-size: 26px;
+         color: var(--gold);
+         display: block;
+         margin-bottom: 6px
+      }
+
+      .dua .ar {
+         font-size: 32px;
+         color: var(--teal);
+         line-height: 1.8;
+         text-align: center
+      }
+
+      .dua p {
+         text-align: center;
+         margin-top: 6px
+      }
+
+      .dua small {
+         display: block;
+         text-align: center;
+         color: var(--muted);
+         margin-top: 8px;
+         font-size: 14px
+      }
+
+      .tools {
+         display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+         gap: 20px
+      }
+
+      .tool {
+         text-align: center
+      }
+
+      .tool h3 {
+         margin-bottom: 6px
+      }
+
+      .tool .cmp {
+         width: 200px;
+         height: 200px;
+         margin: 10px 0
+      }
+
+      .tas {
+         width: 170px;
+         height: 170px;
+         border-radius: 50%;
+         border: 6px solid var(--gold);
+         background: var(--bg);
+         color: var(--ink);
+         box-shadow: inset 0 4px 12px rgba(0, 0, 0, .12), var(--shadow-soft);
+         font: 700 52px Fraunces, "Hind Siliguri", serif;
+         cursor: pointer;
+         transition: transform .1s, background-color .25s, color .25s;
+         margin: 10px 0;
+      }
+
+      .tas:active {
+         transform: scale(.95)
+      }
+
+      .chips {
+         display: flex;
+         gap: 8px;
+         justify-content: center;
+         flex-wrap: wrap;
+         margin: 12px 0
+      }
+
+      .chips button,
+      .rs {
+         border: 1px solid var(--gold);
+         background: var(--bg);
+         color: var(--ink);
+         border-radius: 999px;
+         padding: 6px 14px;
+         cursor: pointer;
+         font: inherit;
+         transition: background-color .2s, color .2s;
+      }
+
+      .chips button[aria-pressed=true] {
+         background: var(--gold);
+         color: #14191C;
+         font-weight: 600
+      }
+
+      .sched {
+         list-style: none;
+         margin: 0 auto;
+         padding: 0;
+         max-width: 720px
+      }
+
+      .sched li {
+         display: flex;
+         gap: 18px;
+         padding: 16px 4px;
+         border-bottom: 1px solid var(--line)
+      }
+
+      .sched b {
+         min-width: 200px;
+         color: var(--teal);
+         font-weight: 600
+      }
+
+      .give {
+         text-align: center
+      }
+
+      .give .ar {
+         font-size: 30px;
+         color: var(--teal)
+      }
+
+      .scroll {
+         overflow-x: auto;
+         max-width: 720px;
+         margin: 0 auto;
+         border: 1px solid var(--line);
+         border-radius: 14px;
+         background: var(--surface);
+         box-shadow: var(--shadow-soft)
+      }
+
+      .rbox {
+         max-height: 420px;
+         overflow-y: auto
+      }
+
+      .rt {
+         border-collapse: collapse;
+         width: 100%;
+         min-width: 0;
+         text-align: center
+      }
+
+      .rt th,
+      .rt td {
+         padding: 10px 12px;
+         border-bottom: 1px solid var(--line)
+      }
+
+      .rt th {
+         position: sticky;
+         top: 0;
+         background: var(--surface);
+         color: var(--teal)
+      }
+
+      .rt tr.today {
+         background: var(--teal);
+         color: #fff
+      }
+
+      .zk {
+         max-width: 620px;
+         margin: 0 auto;
+         display: grid;
+         gap: 12px
+      }
+
+      .zk label {
+         display: grid;
+         gap: 4px;
+         font-weight: 500
+      }
+
+      .zk input {
+         padding: 11px 14px;
+         border: 1px solid var(--line);
+         border-radius: 10px;
+         background: var(--surface);
+         color: var(--ink);
+         font: inherit
+      }
+
+      .zres {
+         padding: 18px;
+         border-radius: 14px;
+         border: 1px solid var(--line);
+         background: var(--zres-bg);
+         color: var(--zres-ink);
+         box-shadow: var(--shadow-soft);
+         text-align: center;
+         font-size: 18px;
+         transition: background-color .25s, color .25s;
+      }
+
+      .zres b {
+         color: var(--zres-gold)
+      }
+
+      .trk {
+         display: flex;
+         flex-wrap: wrap;
+         gap: 10px;
+         justify-content: center
+      }
+
+      .trk label {
+         display: flex;
+         align-items: center;
+         gap: 8px;
+         border: 1px solid var(--gold);
+         border-radius: 999px;
+         padding: 8px 18px;
+         cursor: pointer;
+         background: var(--surface);
+         box-shadow: var(--shadow-soft)
+      }
+
+      .trk input {
+         accent-color: var(--teal);
+         width: 18px;
+         height: 18px
+      }
+
+      .qz {
+         max-width: 620px;
+         margin: 0 auto;
+         text-align: center
+      }
+
+      .qz .o {
+         display: block;
+         width: 100%;
+         margin: 8px 0;
+         padding: 12px;
+         border: 1px solid var(--line);
+         background: var(--bg);
+         color: var(--ink);
+         border-radius: 12px;
+         cursor: pointer;
+         font: inherit;
+         transition: background-color .2s, color .2s;
+      }
+
+      .qz .o:hover {
+         border-color: var(--gold)
+      }
+
+      .qz .o.ok {
+         background: #1b7f4b;
+         color: #fff;
+         border-color: #1b7f4b
+      }
+
+      .qz .o.no {
+         background: #b3392f;
+         color: #fff;
+         border-color: #b3392f
+      }
+
+      .qz .rs {
+         margin-top: 12px
+      }
+
+      .lt {
+         display: grid;
+         grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+         gap: 10px;
+         max-width: 720px;
+         margin: 0 auto
+      }
+
+      .lt button {
+         aspect-ratio: 1;
+         border: 1px solid var(--line);
+         background: var(--surface);
+         color: var(--teal);
+         border-radius: 14px;
+         font: 400 34px Amiri, serif;
+         cursor: pointer;
+         box-shadow: var(--shadow-soft)
+      }
+
+      .lt button:hover,
+      .lt button[aria-pressed=true] {
+         background: var(--gold);
+         color: #14191C
+      }
+
+      .steps {
+         list-style: none;
+         counter-reset: s;
+         max-width: 720px;
+         margin: 0 auto;
+         padding: 0
+      }
+
+      .steps li {
+         counter-increment: s;
+         display: flex;
+         gap: 16px;
+         align-items: flex-start;
+         padding: 14px 0;
+         border-bottom: 1px solid var(--line)
+      }
+
+      .steps li::before {
+         content: counter(s);
+         flex: none;
+         width: 36px;
+         height: 36px;
+         border-radius: 50%;
+         background: var(--gold);
+         color: #14191C;
+         font: 700 18px Fraunces, "Hind Siliguri", serif;
+         display: grid;
+         place-items: center;
+         margin-top: 2px
+      }
+
+      .steps b {
+         display: block;
+         color: var(--teal)
+      }
+
+      .steps .ar {
+         display: inline-block;
+         font-size: 24px;
+         color: var(--teal);
+         margin: 2px 0 0 4px
+      }
+
+      .sl {
+         font-size: clamp(26px, 5vw, 36px);
+         line-height: 2.1;
+         text-align: center
+      }
+
+      .sl .an {
+         color: var(--gold);
+         font-size: .7em
+      }
+
+      .prog {
+         position: fixed;
+         top: 0;
+         left: 0;
+         height: 3px;
+         width: 100%;
+         background: linear-gradient(90deg, var(--gold), var(--teal));
+         transform: scaleX(0);
+         transform-origin: 0 50%;
+         z-index: 50
+      }
+
+      @keyframes riseIn {
+         from {
+            opacity: 0;
+            transform: translateY(26px)
+         }
+
+         to {
+            opacity: 1;
+            transform: none
+         }
+      }
+
+      .bism {
+         animation: shine 9s linear infinite, riseIn 1.1s cubic-bezier(.2, .7, .2, 1) both
+      }
+
+      .hero h1,
+      .hero p.s,
+      .next,
+      .mosque {
+         animation: riseIn 1s cubic-bezier(.2, .7, .2, 1) both
+      }
+
+      .hero h1 {
+         animation-delay: .2s
+      }
+
+      .hero p.s {
+         animation-delay: .35s
+      }
+
+      .next {
+         animation-delay: .5s
+      }
+
+      .mosque {
+         animation: riseIn 1s cubic-bezier(.2, .7, .2, 1) .65s both
+      }
+
+      .rv {
+         opacity: 0;
+         transform: translateY(24px);
+         transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1)
+      }
+
+      .rv.in {
+         opacity: 1;
+         transform: none
+      }
+
+      details {
+         background: var(--surface);
+         border: 1px solid var(--line);
+         border-radius: 14px;
+         padding: 16px 20px;
+         margin: 0 auto 12px;
+         max-width: 720px;
+         box-shadow: var(--shadow-soft)
+      }
+
+      summary {
+         cursor: pointer;
+         font-weight: 600
+      }
+
+      details p {
+         margin: 10px 0 0;
+         color: var(--muted)
+      }
+
+      @media (max-width:820px) {
+         .menubtn {
+            display: inline-block
+         }
+
+         .top nav {
+            display: none;
+            width: 100%;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px 0 4px;
+            border-top: 1px solid var(--hero-border)
+         }
+
+         .top nav.open {
+            display: flex
+         }
+      }
+
+      @media (max-width:720px) {
+         .visit {
+            grid-template-columns: 1fr
+         }
+
+         .sched li {
+            flex-direction: column;
+            gap: 2px
+         }
+      }
+
+      @media (prefers-reduced-motion:reduce) {
+         * {
+            scroll-behavior: auto !important;
+            animation: none !important
+         }
+
+         .sparks {
+            display: none
+         }
+      }
+   </style>
+</head>
+
+<body>
+   <div class="prog" id="pg" aria-hidden="true"></div>
+   <header class="hero">
+      <svg class="pat" aria-hidden="true">
+         <defs>
+            <pattern id="p" width="64" height="64" patternUnits="userSpaceOnUse">
+               <g fill="none" stroke="var(--gold)" stroke-opacity=".18" stroke-width="1">
+                  <rect x="14" y="14" width="36" height="36" />
+                  <rect x="14" y="14" width="36" height="36" transform="rotate(45 32 32)" />
+                  <circle cx="32" cy="32" r="8" />
+               </g>
+            </pattern>
+         </defs>
+         <rect width="100%" height="100%" fill="url(#p)" />
+      </svg>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="sparks" aria-hidden="true"><i style="left:6%;animation-delay:0s;--s:3px"></i><i
+            style="left:14%;animation-delay:3s;animation-duration:15s"></i><i
+            style="left:23%;animation-delay:6s;--s:5px"></i><i
+            style="left:31%;animation-delay:1.5s;animation-duration:10s;--s:3px"></i><i
+            style="left:42%;animation-delay:8s"></i><i
+            style="left:50%;animation-delay:4.5s;animation-duration:14s;--s:3px"></i><i
+            style="left:58%;animation-delay:10s;--s:5px"></i><i
+            style="left:67%;animation-delay:2s;animation-duration:11s"></i><i
+            style="left:75%;animation-delay:7s;--s:3px"></i><i
+            style="left:83%;animation-delay:5s;animation-duration:16s"></i><i
+            style="left:90%;animation-delay:9s;--s:5px"></i><i style="left:96%;animation-delay:11s;--s:3px"></i></div>
+      <div class="wrap in">
+         <div class="top">
+            <a class="brand" href="#top" id="brandTxt">Azhar Ali Jame Masjid</a>
+            <div class="ctrl-group">
+               <button class="langbtn" id="langBtn" type="button"
+                  aria-label="Switch language between English and Bangla">বাংলা</button>
+               <button class="menubtn" id="menuBtn" type="button" aria-expanded="false"
+                  aria-controls="mainNav">Menu</button>
+               <button class="themebtn" id="th" type="button" aria-label="Switch light or dark theme"
+                  title="Toggle Dark / Light Mode">☀</button>
+            </div>
+            <nav id="mainNav">
+               <a href="#prayer" id="navPrayer">Prayer</a>
+               <a href="#duas" id="navDuas">Duas</a>
+               <a href="#tools" id="navTools">Tools</a>
+               <a href="#salah" id="navLearn">Learn</a>
+               <a href="#surahs" id="navSurahs">Surahs</a>
+               <a href="#ramadan" id="navRamadan">Ramadan</a>
+               <a href="#zakat" id="navZakat">Zakat</a>
+               <a href="#programs" id="navPrograms">Programs</a>
+               <a href="#donate" id="navDonate">Donate</a>
+               <a href="#visit" id="navVisit">Visit</a>
+            </nav>
+         </div>
+         <div class="notice-bar" id="noticeBar"><b>Announcement:</b> Daily Fajr & Asr Quran classes and Friday Jumu'ah
+            khutbah at 1:15 PM are open to all.</div>
+         <div id="top" class="bism ar" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+         <h1 id="heroTitle">Azhar Ali Jame Masjid</h1>
+         <p class="s" id="heroSub">A welcoming house of prayer in Dhaka. Come for salah, stay for learning and
+            community.</p>
+         <div class="next" id="next" aria-live="polite">Next prayer: <b>…</b></div>
+         <svg class="mosque" viewBox="0 0 760 230" role="img"
+            aria-label="Illustration of a mosque with a dome and two minarets at dusk">
+            <defs>
+               <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F2D58A" stop-opacity=".95" />
+                  <stop offset="1" stop-color="#B8862B" />
+               </linearGradient>
+            </defs>
+            <circle class="moon" cx="640" cy="52" r="26" fill="#E5B857" />
+            <circle cx="652" cy="46" r="23" fill="var(--moon-cut)" />
+            <g class="stars" fill="var(--gold)">
+               <circle cx="90" cy="40" r="2" />
+               <circle cx="210" cy="70" r="1.6" />
+               <circle cx="520" cy="30" r="2" />
+               <circle cx="330" cy="26" r="1.4" />
+               <circle cx="700" cy="110" r="1.6" />
+            </g>
+            <g fill="url(#g)">
+               <path d="M380 60V34" stroke="#E5B857" stroke-width="3" fill="none" />
+               <path d="M385 16A11 11 0 0 0 385 38A18 18 0 0 1 385 16Z" fill="#E5B857" />
+               <path d="M290 150a90 90 0 0 1 180 0z" />
+               <rect x="262" y="150" width="236" height="64" />
+               <path d="M205 214V92l14-26 14 26v122z" />
+               <path d="M527 214V92l14-26 14 26v122z" />
+               <path d="M219 66V40M541 66V40" stroke="#E5B857" stroke-width="3" />
+               <path d="M130 214v-40a22 22 0 0 1 44 0v40zM586 214v-40a22 22 0 0 1 44 0v40z" />
+            </g>
+            <g fill="var(--moon-cut)">
+               <path d="M356 214v-34a24 24 0 0 1 48 0v34z" />
+               <path d="M296 214v-26a14 14 0 0 1 28 0v26zM436 214v-26a14 14 0 0 1 28 0v26z" />
+               <circle cx="219" cy="112" r="7" />
+               <circle cx="541" cy="112" r="7" />
+            </g>
+            <rect y="214" width="760" height="16" fill="var(--line)" />
+         </svg>
+      </div>
+   </header>
+
+   <main>
+      <section id="prayer">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <rect x="5" y="5" width="14" height="14" fill="currentColor" />
+                  <rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)" fill="currentColor" />
+               </svg></div>
+            <h2 id="prayerTitle">Prayer times</h2>
+            <p class="sub" id="prayerSub">নামাজের সময়সূচি. Calculated for Dhaka (UTC+6) using Karachi method with
+               Hanafi Asr. Please confirm local jamaat times with the masjid.</p>
+            <div class="clockbox">
+               <svg class="clk" viewBox="0 0 200 200" role="img" aria-label="Analog clock showing Bangladesh time">
+                  <circle cx="100" cy="100" r="94" fill="var(--surface)" stroke="var(--gold)" stroke-width="5" />
+                  <circle cx="100" cy="100" r="86" fill="none" stroke="var(--line)" />
+                  <g id="tk" stroke="var(--gold)"></g>
+                  <g font-family="Amiri,serif" font-size="22" fill="var(--teal)" text-anchor="middle"
+                     dominant-baseline="central"><text x="100" y="36">١٢</text><text x="164" y="100">٣</text><text
+                        x="100" y="164">٦</text><text x="36" y="100">٩</text></g>
+                  <g stroke="var(--ink)" stroke-linecap="round">
+                     <line id="hh" x1="100" y1="100" x2="100" y2="64" stroke-width="6" />
+                     <line id="mh" x1="100" y1="100" x2="100" y2="44" stroke-width="4" />
+                  </g>
+                  <line id="sh" x1="100" y1="112" x2="100" y2="34" stroke="var(--gold)" stroke-width="2"
+                     stroke-linecap="round" />
+                  <circle cx="100" cy="100" r="6" fill="var(--gold)" />
+               </svg>
+               <div class="cinfo">
+                  <div class="dig" id="dig">--</div>
+                  <div class="dt" id="dt"></div>
+                  <div class="dt" id="hj" style="margin-top:-4px"></div>
+                  <div class="cd" id="cd"></div>
+                  <div class="dt" id="tzTxt" style="font-size:14px">Bangladesh Standard Time (UTC+6)</div>
+               </div>
+            </div>
+            <div class="times" id="times"></div>
+            <div class="jumuah-box" id="jumuahBox">
+               <div><b>Jumu'ah (Friday):</b> Khutbah & Salah at 1:15 PM (Bangla khutbah with Arabic & English summary)
+               </div>
+               <span style="font-size:14px;color:var(--muted)">Dhaka Local Schedule</span>
+            </div>
+            <p class="note" id="prayerNote">The highlighted card is the next prayer, based on Bangladesh time.</p>
+         </div>
+      </section>
+
+      <section style="padding-top:0">
+         <div class="wrap">
+            <div class="ayah">
+               <div class="ar" lang="ar" dir="rtl">فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا</div>
+               <p id="ayahText">For indeed, with hardship comes ease.</p>
+               <small id="ayahRef">Surah Ash-Sharh (94:5)</small>
+            </div>
+         </div>
+      </section>
+
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+         <symbol id="star" viewBox="0 0 24 24">
+            <rect x="5" y="5" width="14" height="14" fill="currentColor" />
+            <rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)" fill="currentColor" />
+         </symbol>
+      </svg>
+      <section id="duas" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="duasTitle">Duas from the Quran</h2>
+            <p class="sub" id="duasSub">Short Quranic prayers with English and Bangla meanings to learn and recite
+               daily.</p>
+            <div class="grid" id="duasGrid"></div>
+         </div>
+      </section>
+
+      <section id="tools" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="toolsTitle">Daily tools</h2>
+            <p class="sub" id="toolsSub">A digital tasbih counter and the Qibla direction from Dhaka.</p>
+            <div class="tools">
+               <div class="card tool">
+                  <h3 id="tasTitle">Digital tasbih</h3>
+                  <div class="ar" id="tar" lang="ar" dir="rtl" style="font-size:34px;color:var(--teal)"></div>
+                  <div class="chips" id="chips"><button type="button" data-i="0"
+                        aria-pressed="true">Subhanallah</button><button type="button" data-i="1"
+                        aria-pressed="false">Alhamdulillah</button><button type="button" data-i="2"
+                        aria-pressed="false">Allahu Akbar</button></div>
+                  <button class="tas" id="tas" type="button" aria-label="Tap to count">0</button>
+                  <div id="tct" class="cd" aria-live="polite">0 / 33</div>
+                  <p style="margin:8px 0" id="tnm"></p>
+                  <button class="rs" id="trs" type="button">Reset</button>
+               </div>
+               <div class="card tool">
+                  <h3 id="qibTitle">Qibla direction</h3>
+                  <svg class="cmp" viewBox="0 0 200 200" role="img" aria-label="Compass pointing to the Qibla">
+                     <circle cx="100" cy="100" r="92" fill="var(--bg)" stroke="var(--gold)" stroke-width="4" />
+                     <g font-size="14" font-weight="600" fill="var(--muted)" text-anchor="middle"><text x="100"
+                           y="24">N</text><text x="178" y="105">E</text><text x="100" y="188">S</text><text x="22"
+                           y="105">W</text></g>
+                     <g id="nd">
+                        <path d="M100 42l10 58H90z" fill="var(--teal)" />
+                        <path d="M100 158l-10-58h20z" fill="var(--line)" />
+                        <rect x="93" y="34" width="14" height="14" rx="2" fill="var(--ink)" stroke="var(--gold)"
+                           stroke-width="2" />
+                     </g>
+                     <circle cx="100" cy="100" r="6" fill="var(--gold)" />
+                  </svg>
+                  <div class="cd" id="qd"></div>
+                  <button class="rs" id="cbtn" type="button" style="margin-top:10px">Use phone compass</button>
+                  <div id="cst" style="font-size:14px;color:var(--muted);margin-top:6px" aria-live="polite"></div>
+                  <p id="qibNote" style="margin:8px 0 0">Face this way for salah. The square marks the Kaaba.</p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <section id="salah" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="salahTitle">How to pray salah</h2>
+            <p class="sub" id="salahSub"><span class="ar" lang="ar">صَلَاة</span>. A simple step-by-step guide for
+               beginners.</p>
+            <ol class="steps" id="salahSteps"></ol>
+            <div class="scroll" style="margin-top:28px">
+               <table class="rt" id="rakatTable"></table>
+            </div>
+            <p class="note" id="salahNote">Counts follow the Hanafi practice common in Bangladesh. Please ask your imam
+               to teach you in person.</p>
+         </div>
+      </section>
+
+      <section id="surahs" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="surahsTitle">Short surahs to learn</h2>
+            <p class="sub" id="surahsSub">Short surahs with Arabic text, Bangla pronunciation, and meaning.</p>
+            <div class="chips" id="sc" style="margin-bottom:20px"></div>
+            <div class="card" id="sv" style="max-width:740px;margin:0 auto;text-align:center"></div>
+         </div>
+      </section>
+
+      <section id="ramadan" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="ramadanTitle">Ramadan calendar 1448</h2>
+            <p class="sub" id="ramadanSub"><span class="ar" lang="ar">رَمَضَان</span>. Expected to begin around 9
+               February 2027, depending on moon sighting. Sehri ends at Fajr and iftar is at Maghrib, calculated for
+               Dhaka.</p>
+            <p class="cd" id="rc" style="text-align:center;margin:0 0 16px"></p>
+            <div class="scroll rbox">
+               <table class="rt">
+                  <thead>
+                     <tr id="ramadanHead">
+                        <th>Day</th>
+                        <th>Date</th>
+                        <th>Sehri ends</th>
+                        <th>Iftar</th>
+                     </tr>
+                  </thead>
+                  <tbody id="rb"></tbody>
+               </table>
+            </div>
+         </div>
+      </section>
+
+      <section id="zakat" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="zakatTitle">Zakat calculator</h2>
+            <p class="sub" id="zakatSub">Add up what you have held for one lunar year. Zakat is 2.5% once your net
+               wealth reaches the nisab (612.36 g of silver).</p>
+            <div class="zk" id="zk">
+               <label><span id="zl7">Silver price per gram today (BDT)</span><input id="z7" type="number" min="0"
+                     step="any" inputmode="decimal" placeholder="e.g. 160 (enter current local rate)"></label>
+               <label><span id="zl1">Cash and savings (BDT)</span><input id="z1" type="number" min="0" step="any"
+                     inputmode="decimal" placeholder="0"></label>
+               <label><span id="zl2">Value of gold you own (BDT)</span><input id="z2" type="number" min="0" step="any"
+                     inputmode="decimal" placeholder="0"></label>
+               <label><span id="zl3">Value of silver you own (BDT)</span><input id="z3" type="number" min="0" step="any"
+                     inputmode="decimal" placeholder="0"></label>
+               <label><span id="zl4">Business stock and investments (BDT)</span><input id="z4" type="number" min="0"
+                     step="any" inputmode="decimal" placeholder="0"></label>
+               <label><span id="zl5">Money owed to you that you expect back (BDT)</span><input id="z5" type="number"
+                     min="0" step="any" inputmode="decimal" placeholder="0"></label>
+               <label><span id="zl6">Debts you must pay now (BDT)</span><input id="z6" type="number" min="0" step="any"
+                     inputmode="decimal" placeholder="0"></label>
+               <div class="zres" id="zr" aria-live="polite">Enter today’s silver price per gram and your amounts above.
+               </div>
+               <p class="note" id="zakatNote">This is a simple guide. For personal rulings, consult a trusted scholar.
+               </p>
+            </div>
+         </div>
+      </section>
+
+      <section id="mytrk" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="trkTitle">Prayer tracker</h2>
+            <p class="sub" id="trkSub">Tick each prayer as you pray. Saved locally on this device and resets daily in
+               Bangladesh time.</p>
+            <div class="trk" id="trk">
+               <label><input type="checkbox"><span id="tp0">Fajr</span></label>
+               <label><input type="checkbox"><span id="tp1">Dhuhr</span></label>
+               <label><input type="checkbox"><span id="tp2">Asr</span></label>
+               <label><input type="checkbox"><span id="tp3">Maghrib</span></label>
+               <label><input type="checkbox"><span id="tp4">Isha</span></label>
+            </div>
+            <p class="cd" id="tkn" style="text-align:center;margin-top:16px" aria-live="polite"></p>
+         </div>
+      </section>
+
+      <section id="quiz" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="quizTitle">Islam quiz</h2>
+            <p class="sub" id="quizSub">Five quick questions to test what you know.</p>
+            <div class="card qz" id="qb"></div>
+         </div>
+      </section>
+
+      <section id="letters" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="letTitle">Arabic letters</h2>
+            <p class="sub" id="letSub">Learn the 28 letters of the Arabic alphabet. Tap a letter to see its name.</p>
+            <div class="lt" id="lt"></div>
+            <p class="cd" id="ln" style="text-align:center;margin-top:16px;font-size:22px" aria-live="polite">Tap a
+               letter to learn its name.</p>
+         </div>
+      </section>
+
+      <section id="programs" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <rect x="5" y="5" width="14" height="14" fill="currentColor" />
+                  <rect x="5" y="5" width="14" height="14" transform="rotate(45 12 12)" fill="currentColor" />
+               </svg></div>
+            <h2 id="progTitle">Programs for everyone</h2>
+            <p class="sub" id="progSub">Open to families, students and new Muslims. All are welcome.</p>
+            <div class="grid">
+               <article class="card"><svg viewBox="0 0 48 48" aria-hidden="true">
+                     <path d="M8 38V12c8-3 12-1 16 3 4-4 8-6 16-3v26c-8-3-12-1-16 3-4-4-8-6-16-3z" fill="none"
+                        stroke="var(--gold)" stroke-width="2.5" stroke-linejoin="round" />
+                     <path d="M24 15v26" stroke="var(--gold)" stroke-width="2.5" />
+                  </svg>
+                  <h3 id="pr1t">Quran classes</h3>
+                  <p id="pr1d">Tajweed and recitation for children and adults, after Fajr and after Asr.</p>
+               </article>
+               <article class="card"><svg viewBox="0 0 48 48" aria-hidden="true">
+                     <path d="M24 6a18 18 0 1 0 14 29A14 14 0 0 1 24 6z" fill="none" stroke="var(--gold)"
+                        stroke-width="2.5" stroke-linejoin="round" />
+                     <path d="M36 8l1.6 3.4L41 13l-3.4 1.6L36 18l-1.6-3.4L31 13l3.4-1.6z" fill="var(--gold)" />
+                  </svg>
+                  <h3 id="pr2t">Jumu’ah khutbah</h3>
+                  <p id="pr2d">Friday sermon in Bangla with a short Arabic and English summary.</p>
+               </article>
+               <article class="card"><svg viewBox="0 0 48 48" aria-hidden="true">
+                     <path d="M24 40S7 30 7 18a8.5 8.5 0 0 1 17-2 8.5 8.5 0 0 1 17 2c0 12-17 22-17 22z" fill="none"
+                        stroke="var(--gold)" stroke-width="2.5" stroke-linejoin="round" />
+                  </svg>
+                  <h3 id="pr3t">Community care</h3>
+                  <p id="pr3d">Zakat support, iftar meals in Ramadan and help for families in need.</p>
+               </article>
+            </div>
+            <div class="pillars" id="pillarsBox" aria-label="Five pillars of Islam">
+               <span>Shahada</span><span>Salah</span><span>Zakat</span><span>Sawm</span><span>Hajj</span>
+            </div>
+         </div>
+      </section>
+
+      <section id="schedule" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="schedTitle">Weekly schedule</h2>
+            <p class="sub" id="schedSub">Regular weekly masjid activities in Dhaka.</p>
+            <ul class="sched" id="schedList"></ul>
+         </div>
+      </section>
+
+      <section id="donate" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="donTitle">Give and be part of it</h2>
+            <p class="sub" id="donSub">Your support keeps the masjid open and helps families in our neighbourhood.</p>
+            <div class="grid">
+               <article class="card give">
+                  <div class="ar" lang="ar" dir="rtl">صدقة جارية</div>
+                  <h3 id="dn1t">Sadaqah jariyah</h3>
+                  <p id="dn1d">Help with repairs, carpets, lights and the wudu area.</p><a class="btn" id="dn1b"
+                     href="mailto:azharalimasjid@example.com?subject=Sadaqah%20Jariyah">Give sadaqah</a>
+               </article>
+               <article class="card give">
+                  <div class="ar" lang="ar" dir="rtl">زكاة</div>
+                  <h3 id="dn2t">Zakat</h3>
+                  <p id="dn2d">Reach families in need through our zakat committee.</p><a class="btn" id="dn2b"
+                     href="mailto:azharalimasjid@example.com?subject=Zakat%20Contribution">Pay zakat</a>
+               </article>
+               <article class="card give">
+                  <div class="ar" lang="ar" dir="rtl">إفطار</div>
+                  <h3 id="dn3t">Ramadan iftar</h3>
+                  <p id="dn3d">Sponsor iftar meals for fasting neighbours and travellers.</p><a class="btn" id="dn3b"
+                     href="mailto:azharalimasjid@example.com?subject=Ramadan%20Iftar%20Sponsor">Sponsor iftar</a>
+               </article>
+            </div>
+         </div>
+      </section>
+
+      <section id="faq" style="padding-top:0">
+         <div class="wrap">
+            <div class="orn" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <use href="#star" />
+               </svg></div>
+            <h2 id="faqTitle">New here? Questions answered</h2>
+            <p class="sub" id="faqSub">Everything a first-time visitor usually asks.</p>
+            <div id="faqList"></div>
+         </div>
+      </section>
+
+      <section id="visit" style="padding-top:0">
+         <div class="wrap visit">
+            <div>
+               <h2 id="visTitle">Visit us</h2>
+               <p class="sub" id="visSub" style="margin-bottom:0">Road 5, Dhanmondi, Dhaka 1205. Wudu facilities,
+                  limited parking, and a separate prayer space for sisters are available.</p>
+               <a class="btn" id="visMapBtn"
+                  href="https://www.google.com/maps/search/?api=1&query=Dhanmondi+Road+5,+Dhaka" target="_blank"
+                  rel="noopener">Open in Google Maps</a>
+               <a class="btn alt" id="visMailBtn" href="mailto:azharalimasjid@example.com">Contact masjid</a>
+            </div>
+            <div class="card" style="text-align:center">
+               <div class="ar" lang="ar" dir="rtl" style="font-size:40px;color:var(--teal);line-height:1.6">السَّلَامُ
+                  عَلَيْكُمْ</div>
+               <p id="visSalam">Peace be upon you. Everyone is welcome.</p>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <footer><span class="ar" lang="ar" dir="rtl">جَزَاكُمُ ٱللَّهُ خَيْرًا</span><span id="footTxt">© 2026 Azhar Ali Jame
+         Masjid, Dhaka</span></footer>
+
+   <script>
+      (function () {
+         var P = [["Fajr", "الفجر", "ফজর", 5, 15], ["Dhuhr", "الظهر", "যোহর", 12, 0], ["Asr", "العصر", "আসর", 15, 10], ["Maghrib", "المغرب", "মাগরিব", 17, 8], ["Isha", "العشاء", "ইশা", 18, 30]];
+         var isBn = false, NK = 0, selSurah = 0, selLetter = -1;
+
+         function bnNum(str) { return String(str).replace(/\d/g, function (d) { return '০১২৩৪৫৬৭৮৯'[d] }) }
+         function fmt(str) { return isBn ? bnNum(str) : str }
+         function f(h, m) {
+            var tot = ((h * 60 + m) % 1440 + 1440) % 1440;
+            var hh = Math.floor(tot / 60), mm = tot % 60;
+            var s = hh >= 12 ? (isBn ? "অপরাহ্ণ" : "PM") : (isBn ? "পূর্বাহ্ণ" : "AM"), x = hh % 12 || 12;
+            var out = x + ":" + (mm < 10 ? "0" : "") + mm + " " + s;
+            return isBn ? bnNum(out) : out;
+         }
+         function R(x) { return x * Math.PI / 180 }
+         function G(x) { return x * 180 / Math.PI }
+         function dh() {
+            var p = {};
+            new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Dhaka', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false }).formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value });
+            return { y: p.year, mo: p.month, d: p.day, h: p.hour % 24, m: p.minute, s: p.second };
+         }
+         function calc(z) {
+            var LAT = 23.8103, LNG = 90.4125, TZ = 6, Y = z.y, M = z.mo;
+            if (M <= 2) { Y--; M += 12 }
+            var A = Math.floor(Y / 100), B = 2 - A + Math.floor(A / 4);
+            var jd = Math.floor(365.25 * (Y + 4716)) + Math.floor(30.6001 * (M + 1)) + z.d + B - 1524.5;
+            var D = jd - 2451545;
+            var g = (357.529 + .98560028 * D) % 360, q = (280.459 + .98564736 * D) % 360;
+            var L = (q + 1.915 * Math.sin(R(g)) + .02 * Math.sin(R(2 * g))) % 360;
+            var e = 23.439 - 3.6e-7 * D;
+            var RA = G(Math.atan2(Math.cos(R(e)) * Math.sin(R(L)), Math.cos(R(L)))) / 15;
+            var dec = G(Math.asin(Math.sin(R(e)) * Math.sin(R(L))));
+            var eq = q / 15 - RA; eq -= 24 * Math.round(eq / 24);
+            var nn = 12 + TZ - LNG / 15 - eq;
+            function ha(a) {
+               var c = (-Math.sin(R(a)) - Math.sin(R(dec)) * Math.sin(R(LAT))) / (Math.cos(R(dec)) * Math.cos(R(LAT)));
+               return G(Math.acos(Math.max(-1, Math.min(1, c)))) / 15;
+            }
+            var as = G(Math.atan(1 / (2 + Math.tan(R(Math.abs(LAT - dec))))));
+            [nn - ha(18), nn + 0.025, nn + ha(as), nn + ha(.833) + 0.03, nn + ha(18)].forEach(function (t, i) {
+               var mins = ((Math.round(t * 60) % 1440) + 1440) % 1440;
+               P[i][3] = Math.floor(mins / 60);
+               P[i][4] = mins % 60;
+            });
+         }
+
+         var DUAS = [
+            ["رَبِّ زِدْنِي عِلْمًا", "My Lord, increase me in knowledge.", "হে আমার রব, আমার জ্ঞান বৃদ্ধি করুন।", "Surah Ta-Ha (20:114)", "সূরা ত্বহা (২০:১১৪)"],
+            ["رَبِّ اشْرَحْ لِي صَدْرِي", "My Lord, expand my chest for me and ease my task.", "হে আমার রব, আমার বক্ষ প্রশস্ত করে দিন এবং আমার কাজ সহজ করুন।", "Surah Ta-Ha (20:25)", "সূরা ত্বহা (২০:২৫)"],
+            ["حَسْبُنَا ٱللَّهُ وَنِعْمَ ٱلْوَكِيلُ", "Allah is enough for us, and He is the best protector.", "আল্লাহই আমাদের জন্য যথেষ্ট এবং তিনি উত্তম কর্মবিধায়ক।", "Surah Al Imran (3:173)", "সূরা আলে ইমরান (৩:১৭৩)"],
+            ["رَبَّنَا آتِنَا فِي ٱلدُّنْيَا حَسَنَةً", "Our Lord, give us good in this world and good in the next.", "হে আমাদের রব, আমাদের দুনিয়া ও আখিরাতে কল্যাণ দান করুন।", "Surah Al-Baqarah (2:201)", "সূরা আল-বাকারা (২:২০১)"],
+            ["رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ", "Our Lord, accept this from us. You are the All-Hearing, the All-Knowing.", "হে আমাদের রব, আমাদের পক্ষ থেকে কবুল করুন; নিশ্চয়ই আপনি সর্বশ্রোতা, সর্বজ্ঞ।", "Surah Al-Baqarah (2:127)", "সূরা আল-বাকারা (২:১২৭)"],
+            ["رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا", "Our Lord, do not hold us to account if we forget or make a mistake.", "হে আমাদের রব, আমরা ভুলে গেলে বা ভুল করলে আমাদের পাকড়াও করবেন না।", "Surah Al-Baqarah (2:286)", "সূরা আল-বাকারা (২:২৮৬)"],
+            ["رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا", "Our Lord, pour patience upon us and make our steps firm.", "হে আমাদের রব, আমাদের ওপর ধৈর্য ঢেলে দিন ও আমাদের কদম দৃঢ় রাখুন।", "Surah Al-Baqarah (2:250)", "সূরা আল-বাকারা (২:২৫০)"],
+            ["رَبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا", "My Lord, have mercy on my parents as they raised me when I was small.", "হে আমার রব, আমার বাবা-মায়ের প্রতি দয়া করুন, যেমন তাঁরা শৈশবে আমাকে লালন-পালন করেছেন।", "Surah Al-Isra (17:24)", "সূরা বনী ইসরাঈল (১৭:২৪)"]
+         ];
+         function renderDuas() {
+            document.getElementById('duasGrid').innerHTML = DUAS.map(function (d) {
+               return '<article class="card dua"><div class="ar" lang="ar" dir="rtl">' + d[0] + '</div><p>' + (isBn ? d[2] : d[1]) + '</p><small>' + (isBn ? d[4] : d[3]) + '</small></article>';
+            }).join('');
+         }
+
+         var STEPS = [
+            ["Prepare", "Make wudu, face the Qibla and make the intention in your heart.", "প্রস্তুতি ও নিয়ত", "অজু করুন, কিবলামুখী হয়ে দাঁড়ান এবং মনে মনে নামাজের নিয়ত করুন।", ""],
+            ["Takbir", "Raise your hands to your ears and say", "তাকবীরে তাহরিমা", "দুই হাত কান পর্যন্ত উঠিয়ে বলুন", "ٱللَّهُ أَكْبَرُ"],
+            ["Qiyam, standing", "Place your hands on your chest/navel, recite Al-Fatihah and then another surah.", "কিয়াম (দাঁড়ানো)", "হাত বেঁধে সানা, সূরা ফাতিহা এবং অন্য একটি সূরা বা আয়াত পড়ুন।", ""],
+            ["Ruku, bowing", "Bow with a straight back and say three times", "রুকু", "পিঠ সোজা রেখে মাথা ঝুঁকিয়ে তিনবার বলুন", "سُبْحَانَ رَبِّيَ ٱلْعَظِيمِ"],
+            ["Rise", "Stand up straight and say", "রুকু থেকে দাঁড়ানো", "সোজা হয়ে দাঁড়িয়ে বলুন", "سَمِعَ ٱللَّهُ لِمَنْ حَمِدَهُ"],
+            ["Sujud, prostration", "Go down with forehead, nose, palms, knees and toes on the ground. Say three times: ... Sit briefly, then make a second sujud.", "সিজদা", "কপাল, নাক, দুই হাতের তালু, হাঁটু ও পায়ের আঙুল মাটিতে রেখে তিনবার বলুন: ... এরপর সংক্ষেপে বসে দ্বিতীয় সিজদা করুন।", "سُبْحَانَ رَبِّيَ ٱلْأَعْلَىٰ"],
+            ["Sit and recite", "After every two rakat, sit and recite the tashahhud. In the last sitting, add the salawat and a dua.", "বৈঠক (তাশাহহুদ)", "প্রতি দুই রাকাত পর বসে তাশাহহুদ (আত্তাহিয়্যাতু) পড়ুন। শেষ বৈঠকে দরুদ শরীফ ও দোয়া মাসূরা পড়ুন।", ""],
+            ["Salam", "Turn your head to the right and then to the left, saying", "সালাম ফেরানো", "প্রথমে ডান দিকে এবং পরে বাম দিকে মুখ ফিরিয়ে বলুন", "ٱلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ ٱللَّهِ"]
+         ];
+         function renderSalah() {
+            document.getElementById('salahSteps').innerHTML = STEPS.map(function (s) {
+               var t = isBn ? s[2] : s[0], d = isBn ? s[3] : s[1], ar = s[4] ? ' <span class="ar" lang="ar">' + s[4] + '</span>' : '';
+               return '<li><div><b>' + t + '</b>' + d + ar + '</div></li>';
+            }).join('');
+            document.getElementById('rakatTable').innerHTML = isBn
+               ? '<thead><tr><th>নামাজ</th><th>ফরজ রাকাত</th><th>সুন্নত ও বিতর</th></tr></thead><tbody><tr><td>ফজর</td><td>২</td><td>ফরজের আগে ২ রাকাত সুন্নত</td></tr><tr><td>যোহর</td><td>৪</td><td>আগে ৪ রাকাত, পরে ২ রাকাত সুন্নত</td></tr><tr><td>আসর</td><td>৪</td><td>আগে ৪ রাকাত সুন্নত (গাইরে মুয়াক্কাদাহ)</td></tr><tr><td>মাগরিব</td><td>৩</td><td>পরে ২ রাকাত সুন্নত</td></tr><tr><td>ইশা</td><td>৪</td><td>পরে ২ রাকাত সুন্নত, এরপর ৩ রাকাত বিতর</td></tr></tbody>'
+               : '<thead><tr><th>Prayer</th><th>Fard rakat</th><th>Common sunnah</th></tr></thead><tbody><tr><td>Fajr</td><td>2</td><td>2 before</td></tr><tr><td>Dhuhr</td><td>4</td><td>4 before, 2 after</td></tr><tr><td>Asr</td><td>4</td><td>4 before, optional</td></tr><tr><td>Maghrib</td><td>3</td><td>2 after</td></tr><tr><td>Isha</td><td>4</td><td>2 after, then 3 witr</td></tr></tbody>';
+         }
+
+         var SCHED = [
+            ["Daily, after Fajr", "Quran class for children and adults", "প্রতিদিন, ফজরের পর", "শিশু ও বড়দের জন্য সহীহ কুরআন শিক্ষা ক্লাস"],
+            ["Daily, after Asr", "Hadith reading with the imam", "প্রতিদিন, আসরের পর", "ইমাম সাহেবের সাথে হাদিস পাঠ ও আলোচনা"],
+            ["Friday, 1:15 PM", "Jumu’ah khutbah and prayer", "শুক্রবার, দুপুর ১:১৫টা", "জুমার খুতবা ও নামাজ"],
+            ["Friday, after Maghrib", "Youth halaqa and tea", "শুক্রবার, মাগরিবের পর", "যুবকদের ইসলামিক হালাকা ও আলোচনা"],
+            ["Sunday, after Isha", "Questions and answers with the imam", "রবিবার, ইশার পর", "ইমাম সাহেবের সাথে প্রশ্নোত্তর পর্ব"]
+         ];
+         function renderSched() {
+            document.getElementById('schedList').innerHTML = SCHED.map(function (s) {
+               return '<li><b>' + (isBn ? s[2] : s[0]) + '</b><span>' + (isBn ? s[3] : s[1]) + '</span></li>';
+            }).join('');
+         }
+
+         var FAQS = [
+            ["Can non-Muslims visit the masjid?", "Yes. Everyone is welcome to visit, ask questions and see how prayer works. Please dress modestly and remove your shoes at the entrance.", "অমুসলিমরা কি মসজিদ পরিদর্শন করতে পারবেন?", "হ্যাঁ, সবাইকে স্বাগতম। যে কেউ এসে মসজিদ দেখতে ও ইসলাম সম্পর্কে জানতে পারবেন। অনুগ্রহ করে শালীন পোশাক পরিধান করুন এবং প্রবেশপথে জুতা খুলে রাখুন।"],
+            ["Is there a prayer space for women?", "Yes, there is a separate prayer hall for sisters with its own entrance and wudu area.", "মহিলাদের জন্য কি আলাদা নামাজের ব্যবস্থা আছে?", "হ্যাঁ, মা-বোনদের জন্য আলাদা প্রবেশপথ ও অজুখানাসহ পৃথক নামাজের ব্যবস্থা রয়েছে।"],
+            ["How do I join the Quran classes?", "Write to us by email or speak to the imam after any prayer. Classes are open to beginners.", "কুরআন শিক্ষা ক্লাসে কীভাবে ভর্তি হবো?", "ইমেইলে যোগাযোগ করুন অথবা যেকোনো নামাজের পর ইমাম সাহেবের সাথে কথা বলুন। নতুনদের জন্যও ক্লাস উন্মুক্ত।"],
+            ["How are the prayer times worked out?", "They are calculated for Dhaka (UTC+6) each day using the Karachi method with Hanafi Asr. Local jamaat times may differ by a few minutes.", "নামাজের সময়সূচি কীভাবে নির্ধারণ করা হয়েছে?", "ঢাকা (UTC+6) অনুযায়ী করাচি পদ্ধতি ও হানাফি আসর অনুসারে প্রতিদিন স্বয়ংক্রিয়ভাবে হিসাব করা হয়। স্থানীয় জামাতের সময় কয়েক মিনিট কমবেশি হতে পারে।"]
+         ];
+         function renderFaq() {
+            document.getElementById('faqList').innerHTML = FAQS.map(function (q) {
+               return '<details><summary>' + (isBn ? q[2] : q[0]) + '</summary><p>' + (isBn ? q[3] : q[1]) + '</p></details>';
+            }).join('');
+         }
+
+         var QZ = [
+            ['How many pillars of Islam are there?', ['3', '4', '5', '6'], 2, 'ইসলামের মূল স্তম্ভ কয়টি?', ['৩টি', '৪টি', '৫টি', '৬টি']],
+            ['In which month do Muslims fast?', ['Shawwal', 'Ramadan', 'Rajab', 'Muharram'], 1, 'মুসলমানরা কোন মাসে রোজা রাখেন?', ['শাওয়াল', 'রমজান', 'রজব', 'মুহররম']],
+            ['Which prophet built the Kaaba with his son Ismail?', ['Ibrahim', 'Musa', 'Isa', 'Nuh'], 0, 'কোন নবী তাঁর পুত্র ইসমাইল (আ.)-কে নিয়ে কাবা ঘর নির্মাণ করেন?', ['ইবরাহীম (আ.)', 'মূসা (আ.)', 'ঈসা (আ.)', 'নূহ (আ.)']],
+            ['How many fard rakat are in the Fajr prayer?', ['2', '3', '4', '5'], 0, 'ফজরের ফরজ নামাজ কয় রাকাত?', ['২ রাকাত', '৩ রাকাত', '৪ রাকাত', '৫ রাকাত']],
+            ['What is the first surah of the Quran?', ['Al-Baqarah', 'Al-Fatihah', 'Al-Ikhlas', 'An-Nas'], 1, 'পবিত্র কুরআনের প্রথম সূরা কোনটি?', ['সূরা আল-বাকারা', 'সূরা আল-ফাতিহা', 'সূরা আল-ইখলাস', 'সূরা আন-নাস']]
+         ], qi = 0, qs = 0;
+
+         function qshow() {
+            var q = QZ[qi], box = document.getElementById('qb');
+            if (!q) {
+               var scTxt = isBn ? ('আপনি ' + bnNum(QZ.length) + 'টির মধ্যে ' + bnNum(qs) + 'টি সঠিক উত্তর দিয়েছেন') : ('You scored ' + qs + ' out of ' + QZ.length);
+               var msg = qs === QZ.length
+                  ? (isBn ? 'মাশাআল্লাহ! সবগুলো উত্তর সঠিক হয়েছে!' : 'Masha\u2019Allah, a perfect score!')
+                  : (isBn ? 'চমৎকার চেষ্টা! আবার খেলে অনুশীলন করুন।' : 'Good effort. Try again to improve.');
+               box.innerHTML = '<h3>' + scTxt + '</h3><p>' + msg + '</p><button class="rs" id="qr" type="button">' + (isBn ? 'আবার খেলুন' : 'Play again') + '</button>';
+               document.getElementById('qr').onclick = function () { qi = 0; qs = 0; qshow() };
+               return;
+            }
+            var qTitle = isBn ? q[3] : q[0], opts = isBn ? q[4] : q[1];
+            var qCount = isBn ? ('প্রশ্ন ' + bnNum(qi + 1) + ' / ' + bnNum(QZ.length)) : ('Question ' + (qi + 1) + ' of ' + QZ.length);
+            box.innerHTML = '<p>' + qCount + '</p><h3 style="margin-bottom:12px">' + qTitle + '</h3>' + opts.map(function (o, i) { return '<button class="o" type="button" data-i="' + i + '">' + o + '</button>' }).join('') + '<p id="qf" aria-live="polite"></p>';
+            var os = box.querySelectorAll('.o');
+            os.forEach(function (b) {
+               b.onclick = function () {
+                  var i = +b.dataset.i;
+                  os.forEach(function (x) { x.disabled = true });
+                  if (i === q[2]) { qs++; b.classList.add('ok'); document.getElementById('qf').textContent = isBn ? 'সঠিক উত্তর!' : 'Correct!' }
+                  else { b.classList.add('no'); os[q[2]].classList.add('ok'); document.getElementById('qf').textContent = isBn ? 'সঠিক হয়নি।' : 'Not quite.' }
+                  var nb = document.createElement('button'); nb.className = 'rs'; nb.type = 'button';
+                  nb.textContent = qi < QZ.length - 1 ? (isBn ? 'পরবর্তী প্রশ্ন' : 'Next question') : (isBn ? 'ফলাফল দেখুন' : 'See my score');
+                  nb.onclick = function () { qi++; qshow() }; box.appendChild(nb);
+               }
+            });
+         }
+
+         var LA = 'ابتثجحخدذرزسشصضطظعغفقكلمنهوي',
+            LN = ['Alif', 'Baa', 'Taa', 'Thaa', 'Jeem', 'Haa', 'Khaa', 'Daal', 'Dhaal', 'Raa', 'Zay', 'Seen', 'Sheen', 'Saad', 'Daad', 'Taa (heavy)', 'Zaa (heavy)', 'Ayn', 'Ghayn', 'Faa', 'Qaaf', 'Kaaf', 'Laam', 'Meem', 'Noon', 'Haa', 'Waaw', 'Yaa'],
+            LNB = ['আলিফ', 'বা', 'তা', 'ছা', 'জীম', 'হা', 'খা', 'দাল', 'যাল', 'রা', 'যা', 'সীন', 'শীন', 'ছোয়াদ', 'দোয়াদ', 'তোয়া', 'যোয়া', 'আইন', 'গাইন', 'ফা', 'ক্বাফ', 'কাফ', 'লাম', 'মীম', 'নূন', 'হা', 'ওয়াও', 'ইয়া'];
+         document.getElementById('lt').innerHTML = LA.split('').map(function (c, i) { return '<button type="button" lang="ar" data-i="' + i + '" aria-pressed="false">' + c + '</button>' }).join('');
+         var lb = document.querySelectorAll('#lt button');
+         lb.forEach(function (b) {
+            b.onclick = function () {
+               selLetter = +b.dataset.i;
+               lb.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false') });
+               document.getElementById('ln').textContent = b.textContent + ' — ' + (isBn ? LNB[selLetter] : LN[selLetter]);
+            }
+         });
+
+         var SR = [
+            ['Al-Fatihah', 'সূরা আল-ফাতিহা', '7 ayat', '৭ আয়াত', 'The opening prayer: praise of Allah and a request for guidance on the straight path.', 'অর্থ: সমস্ত প্রশংসা আল্লাহর জন্য, যিনি বিশ্বজগতের রব; পরম করুণাময়, অসীম দয়ালু; বিচার দিনের মালিক। আমরা কেবল আপনারই ইবাদত করি এবং আপনারই সাহায্য চাই। আমাদের সরল পথ দেখান।', ['بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ', 'ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ', 'ٱلرَّحْمَٰنِ ٱلرَّحِيمِ', 'مَٰلِكِ يَوْمِ ٱلدِّينِ', 'إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ', 'ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ', 'صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ']],
+            ['Al-Ikhlas', 'সূরা আল-ইখলাস', '4 ayat', '৪ আয়াত', 'Allah is One and Eternal. He neither begets nor is born, and nothing equals Him.', 'অর্থ: বলুন, তিনিই আল্লাহ, এক ও অদ্বিতীয়। আল্লাহ অমুখাপেক্ষী। তিনি কাউকে জন্ম দেননি এবং তাঁকেও জন্ম দেওয়া হয়নি। আর তাঁর সমতুল্য কেউ নেই।', ['قُلْ هُوَ ٱللَّهُ أَحَدٌ', 'ٱللَّهُ ٱلصَّمَدُ', 'لَمْ يَلِدْ وَلَمْ يُولَدْ', 'وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ']],
+            ['Al-Falaq', 'সূরা আল-ফালাক', '5 ayat', '৫ আয়াত', 'Seeking Allah’s protection from darkness, mischief, and envy.', 'অর্থ: বলুন, আমি আশ্রয় নিচ্ছি ঊষার রবের কাছে, তিনি যা সৃষ্টি করেছেন তার অনিষ্ট থেকে, রাতের অন্ধকারের অনিষ্ট থেকে এবং হিংসুকের অনিষ্ট থেকে।', ['قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ', 'مِن شَرِّ مَا خَلَقَ', 'وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ', 'وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلْعُقَدِ', 'وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ']],
+            ['An-Nas', 'সূরা আন-নাস', '6 ayat', '৬ আয়াত', 'Seeking Allah’s protection from inner whispers of evil among jinn and mankind.', 'অর্থ: বলুন, আমি আশ্রয় নিচ্ছি মানুষের রব, মানুষের মালিক, মানুষের ইলাহর কাছে—প্রত্যাবর্তনশীল কুমন্ত্রণাদাতার অনিষ্ট থেকে, যা জ্বিন ও মানুষের মধ্য থেকে আসে।', ['قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ', 'مَلِكِ ٱلنَّاسِ', 'إِلَٰهِ ٱلنَّاسِ', 'مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ', 'ٱلَّذِي يُوَسْوِسُ فِي صُدُورِ ٱلنَّاسِ', 'مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ']]
+         ];
+         function an(n) { return bnNum(n) }
+         function sshow(i) {
+            selSurah = i; var s = SR[i];
+            document.getElementById('sv').innerHTML = '<h3>' + (isBn ? s[1] : s[0]) + '</h3><p class="note" style="margin:4px 0 10px">' + (isBn ? s[3] : s[2]) + '</p><div class="ar sl" lang="ar" dir="rtl">' + s[6].map(function (l, k) { return l + ' <span class="an">\u06dd' + an(k + 1) + '</span>' }).join('<br>') + '</div><p style="margin-top:12px">' + (isBn ? s[5] : s[4]) + '</p>';
+         }
+         function renderSurahChips() {
+            document.getElementById('sc').innerHTML = SR.map(function (s, i) { return '<button type="button" data-i="' + i + '" aria-pressed="' + (i === selSurah ? 'true' : 'false') + '">' + (isBn ? s[1] : s[0]) + '</button>' }).join('');
+            var sb = document.querySelectorAll('#sc button');
+            sb.forEach(function (b) { b.onclick = function () { sb.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false') }); sshow(+b.dataset.i) } });
+            sshow(selSurah);
+         }
+
+         var ZK = [
+            ['سُبْحَانَ ٱللَّهِ', 'Glory be to Allah', 'আল্লাহ পবিত্র ও মহান', 'Subhanallah', 'সুবহানাল্লাহ'],
+            ['ٱلْحَمْدُ لِلَّهِ', 'Praise be to Allah', 'সকল প্রশংসা আল্লাহর জন্য', 'Alhamdulillah', 'আলহামদুলিল্লাহ'],
+            ['ٱللَّهُ أَكْبَرُ', 'Allah is the greatest', 'আল্লাহ সর্বশ্রেষ্ঠ', 'Allahu Akbar', 'আল্লাহু আকবার']
+         ], di = 0, cn = 0, tb = document.getElementById('tas'), tc = document.getElementById('tct');
+
+         function sh() {
+            tb.textContent = fmt(cn);
+            var mod = fmt(cn % 33), tot = fmt(33), rnd = fmt(Math.floor(cn / 33));
+            tc.textContent = isBn
+               ? (mod + ' / ' + tot + (cn >= 33 ? ', সম্পন্ন তসবিহ: ' + rnd + ' বার' : ''))
+               : (mod + ' / ' + tot + (cn >= 33 ? ', rounds done: ' + rnd : ''));
+            document.getElementById('tar').textContent = ZK[di][0];
+            document.getElementById('tnm').textContent = isBn ? ZK[di][2] : ZK[di][1];
+            document.querySelectorAll('#chips button').forEach(function (b, idx) { b.textContent = isBn ? ZK[idx][4] : ZK[idx][3] });
+         }
+         tb.addEventListener('click', function () { cn++; try { navigator.vibrate && navigator.vibrate(cn % 33 ? 12 : [60, 40, 60]) } catch (x) { } sh() });
+         document.getElementById('trs').addEventListener('click', function () { cn = 0; sh() });
+         document.querySelectorAll('#chips button').forEach(function (b) { b.addEventListener('click', function () { di = +b.dataset.i; cn = 0; document.querySelectorAll('#chips button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false') }); sh() }) });
+
+         var a1 = R(23.8103), a2 = R(21.4225), dl = R(39.8262 - 90.4125);
+         var br = (G(Math.atan2(Math.sin(dl) * Math.cos(a2), Math.cos(a1) * Math.sin(a2) - Math.sin(a1) * Math.cos(a2) * Math.cos(dl))) + 360) % 360;
+         document.getElementById('nd').setAttribute('transform', 'rotate(' + br + ' 100 100)');
+
+         var MN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+            MNB = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর'];
+         function ramadan() {
+            var S = Date.UTC(2027, 1, 9), td = dh(), T = Date.UTC(td.y, td.mo - 1, td.d), df = Math.round((S - T) / 864e5), rows = '';
+            for (var i = 0; i < 30; i++) {
+               var d = new Date(S + i * 864e5), m = d.getUTCMonth() + 1, dd = d.getUTCDate();
+               calc({ y: d.getUTCFullYear(), mo: m, d: dd });
+               var dayStr = fmt(i + 1), dateStr = isBn ? (bnNum(dd) + ' ' + MNB[m - 1]) : (dd + ' ' + MN[m - 1]);
+               rows += '<tr' + (T === S + i * 864e5 ? ' class="today"' : '') + '><td>' + dayStr + '</td><td>' + dateStr + '</td><td>' + f(P[0][3], P[0][4]) + '</td><td>' + f(P[3][3], P[3][4]) + '</td></tr>';
+            }
+            calc(td); document.getElementById('rb').innerHTML = rows;
+            document.getElementById('rc').textContent = isBn
+               ? (df > 0 ? 'রমজান শুরু হতে আনুমানিক ' + bnNum(df) + ' দিন বাকি।' : (df > -30 ? 'আজ পবিত্র রমজানের ' + bnNum(1 - df) + 'তম দিন।' : 'রমজান ১৪৪৮ শেষ হয়েছে। ঈদ মোবারক!'))
+               : (df > 0 ? 'Ramadan is expected to begin in ' + df + ' days.' : (df > -30 ? 'Today is day ' + (1 - df) + ' of Ramadan.' : 'Ramadan 1448 has ended. Eid Mubarak!'));
+         }
+
+         function zc() {
+            var v = function (i) { return Math.max(0, parseFloat(document.getElementById(i).value) || 0) },
+               r = document.getElementById('zr'),
+               n = function (x) { var s = Math.round(x).toLocaleString('en-US'); return isBn ? bnNum(s) : s },
+               sp = v('z7'), ns = sp * 612.36,
+               net = v('z1') + v('z2') + v('z3') + v('z4') + v('z5') - v('z6');
+            if (!sp) {
+               r.textContent = isBn
+                  ? 'নিসাব হিসাব করার জন্য প্রথমে আজকের প্রতি গ্রাম রুপার দাম লিখুন।'
+                  : 'Enter today’s silver price per gram first, so the nisab can be worked out.';
+               return;
+            }
+            if (net >= ns) {
+               r.innerHTML = isBn
+                  ? 'প্রদেয় যাকাত: <b>' + n(net * .025) + ' টাকা</b> (মোট সম্পদ ' + n(net) + ' টাকার ২.৫%)। নিসাব: ' + n(ns) + ' টাকা।'
+                  : 'Zakat due: <b>BDT ' + n(net * .025) + '</b> (2.5% of BDT ' + n(net) + '). Nisab: BDT ' + n(ns) + '.';
+            } else {
+               r.innerHTML = isBn
+                  ? 'আপনার নিট সম্পদ ' + n(Math.max(net, 0)) + ' টাকা, যা নিসাব (' + n(ns) + ' টাকা)-এর চেয়ে কম। তাই যাকাত ফরজ নয়।'
+                  : 'Your net wealth is BDT ' + n(Math.max(net, 0)) + ', below the nisab of BDT ' + n(ns) + ', so zakat is not due.';
+            }
+         }
+         document.querySelectorAll('#zk input').forEach(function (i) { i.addEventListener('input', zc) });
+
+         function trkShow() {
+            var box = document.querySelectorAll('#trk input'), n = 0;
+            box.forEach(function (b) { if (b.checked) n++ });
+            document.getElementById('tkn').textContent = isBn
+               ? ('আজ ৫ ওয়াক্তের মধ্যে ' + bnNum(n) + ' ওয়াক্ত নামাজ আদায় করা হয়েছে' + (n === 5 ? '। আল্লাহ কবুল করুন।' : ''))
+               : (n + ' of 5 prayers marked today' + (n === 5 ? '. May Allah accept them.' : ''));
+         }
+         function trk() {
+            var t = dh(), key = 'pt-' + t.y + '-' + t.mo + '-' + t.d, box = document.querySelectorAll('#trk input'), st = [];
+            try { st = JSON.parse(localStorage.getItem(key) || '[]') } catch (x) { }
+            box.forEach(function (b, i) { b.checked = !!st[i]; b.addEventListener('change', function () { var a = []; box.forEach(function (x) { a.push(x.checked) }); try { localStorage.setItem(key, JSON.stringify(a)) } catch (x) { } trkShow() }) });
+            trkShow();
+         }
+
+         function applyLang() {
+            document.documentElement.lang = isBn ? 'bn' : 'en';
+            document.title = isBn ? 'আজহার আলী জামে মসজিদ, ঢাকা' : 'Azhar Ali Jame Masjid, Dhaka';
+            document.getElementById('langBtn').textContent = isBn ? 'English' : 'বাংলা';
+            document.getElementById('menuBtn').textContent = isBn ? 'মেনু' : 'Menu';
+            document.getElementById('brandTxt').textContent = isBn ? 'আজহার আলী জামে মসজিদ' : 'Azhar Ali Jame Masjid';
+
+            var navMap = {
+               navPrayer: ['Prayer', 'নামাজ'], navDuas: ['Duas', 'দোয়া'], navTools: ['Tools', 'টুলস'],
+               navLearn: ['Learn', 'নামাজ শিক্ষা'], navSurahs: ['Surahs', 'সূরা'], navRamadan: ['Ramadan', 'রমজান'],
+               navZakat: ['Zakat', 'যাকাত'], navPrograms: ['Programs', 'প্রোগ্রাম'], navDonate: ['Donate', 'দান'], navVisit: ['Visit', 'ঠিকানা']
+            };
+            Object.keys(navMap).forEach(function (id) { document.getElementById(id).textContent = navMap[id][isBn ? 1 : 0] });
+
+            document.getElementById('noticeBar').innerHTML = isBn
+               ? '<b>ঘোষণা:</b> প্রতিদিন ফজর ও আসরের পর কুরআন শিক্ষা এবং শুক্রবার দুপুর ১:১৫টায় জুমার খুতবা অনুষ্ঠিত হয়।'
+               : '<b>Announcement:</b> Daily Fajr & Asr Quran classes and Friday Jumu\'ah khutbah at 1:15 PM are open to all.';
+            document.getElementById('heroTitle').textContent = isBn ? 'আজহার আলী জামে মসজিদ' : 'Azhar Ali Jame Masjid';
+            document.getElementById('heroSub').textContent = isBn
+               ? 'ঢাকার প্রাণকেন্দ্রে শান্তি ও ইবাদতের ঠিকানা। নামাজ, কুরআন শিক্ষা ও ভ্রাতৃত্বের মিলনমেলা।'
+               : 'A welcoming house of prayer in Dhaka. Come for salah, stay for learning and community.';
+
+            document.getElementById('prayerTitle').textContent = isBn ? 'নামাজের সময়সূচি' : 'Prayer times';
+            document.getElementById('prayerSub').textContent = isBn
+               ? 'ঢাকা (UTC+6) অনুযায়ী নামাজের সময় (হানাফি আসর অনুসারে)। স্থানীয় জামাতের সময় মসজিদ থেকে যাচাই করুন।'
+               : 'Calculated for Dhaka (UTC+6) using Karachi method with Hanafi Asr. Please confirm local jamaat times with the masjid.';
+            document.getElementById('tzTxt').textContent = isBn ? 'বাংলাদেশ স্ট্যান্ডার্ড টাইম (UTC+6)' : 'Bangladesh Standard Time (UTC+6)';
+            document.getElementById('jumuahBox').innerHTML = isBn
+               ? '<div><b>জুমার নামাজ (শুক্রবার):</b> খুতবা ও নামাজ দুপুর ১:১৫টায় (বাংলা খুতবা ও সংক্ষিপ্ত সারসংক্ষেপ)</div><span style="font-size:14px;color:var(--muted)">ঢাকা সময়সূচি</span>'
+               : '<div><b>Jumu\'ah (Friday):</b> Khutbah & Salah at 1:15 PM (Bangla khutbah with Arabic & English summary)</div><span style="font-size:14px;color:var(--muted)">Dhaka Local Schedule</span>';
+            document.getElementById('prayerNote').textContent = isBn
+               ? 'হাইলাইট করা কার্ডটি বাংলাদেশ সময় অনুযায়ী পরবর্তী নামাজ নির্দেশ করছে।'
+               : 'The highlighted card is the next prayer, based on Bangladesh time.';
+
+            document.getElementById('ayahText').textContent = isBn ? 'নিশ্চয়ই কষ্টের সাথেই স্বস্তি রয়েছে।' : 'For indeed, with hardship comes ease.';
+            document.getElementById('ayahRef').textContent = isBn ? 'সূরা আশ-শারহ (৯৪:৫)' : 'Surah Ash-Sharh (94:5)';
+
+            document.getElementById('duasTitle').textContent = isBn ? 'কুরআন থেকে নির্বাচিত দোয়া' : 'Duas from the Quran';
+            document.getElementById('duasSub').textContent = isBn ? 'প্রতিদিন পড়ার ও মুখস্থ করার জন্য অর্থসহ কুরআনের দোয়া।' : 'Short Quranic prayers with English and Bangla meanings to learn and recite daily.';
+            renderDuas();
+
+            document.getElementById('toolsTitle').textContent = isBn ? 'দৈনন্দিন টুলস' : 'Daily tools';
+            document.getElementById('toolsSub').textContent = isBn ? 'ডিজিটাল তসবিহ কাউন্টার এবং ঢাকা থেকে কিবলার দিক।' : 'A digital tasbih counter and the Qibla direction from Dhaka.';
+            document.getElementById('tasTitle').textContent = isBn ? 'ডিজিটাল তসবিহ' : 'Digital tasbih';
+            document.getElementById('trs').textContent = isBn ? 'রিসেট' : 'Reset';
+            document.getElementById('qibTitle').textContent = isBn ? 'কিবলার দিক' : 'Qibla direction';
+            document.getElementById('qd').textContent = isBn ? (bnNum(br.toFixed(1)) + '° উত্তর দিক থেকে') : (br.toFixed(1) + '° from North');
+            document.getElementById('cbtn').textContent = isBn ? 'ফোনের কম্পাস চালু করুন' : 'Use phone compass';
+            document.getElementById('qibNote').textContent = isBn ? 'নামাজের জন্য এই দিকে মুখ করে দাঁড়ান। বর্গক্ষেত্রটি পবিত্র কাবা নির্দেশ করে।' : 'Face this way for salah. The square marks the Kaaba.';
+            sh();
+
+            document.getElementById('salahTitle').textContent = isBn ? 'নামাজ আদায়ের নিয়ম' : 'How to pray salah';
+            document.getElementById('salahSub').innerHTML = isBn
+               ? '<span class="ar" lang="ar">صَلَاة</span> — নতুনদের জন্য ধাপে ধাপে সহজ নামাজ শিক্ষা।'
+               : '<span class="ar" lang="ar">صَلَاة</span>. A simple step-by-step guide for beginners.';
+            document.getElementById('salahNote').textContent = isBn
+               ? 'রাকাত সংখ্যা বাংলাদেশে প্রচলিত হানাফি মাযহাব অনুসারে দেওয়া হয়েছে। সরাসরি ইমাম সাহেবের কাছ থেকে শিখে নিন।'
+               : 'Counts follow the Hanafi practice common in Bangladesh. Please ask your imam to teach you in person.';
+            renderSalah();
+
+            document.getElementById('surahsTitle').textContent = isBn ? 'ছোট সূরাসমূহ' : 'Short surahs to learn';
+            document.getElementById('surahsSub').textContent = isBn ? 'নামাজে পাঠের জন্য ছোট সূরাসমূহ ও বাংলা অর্থ।' : 'Short surahs with Arabic text, Bangla pronunciation, and meaning.';
+            renderSurahChips();
+
+            document.getElementById('ramadanTitle').textContent = isBn ? 'রমজান ক্যালেন্ডার ১৪৪৮' : 'Ramadan calendar 1448';
+            document.getElementById('ramadanSub').innerHTML = isBn
+               ? '<span class="ar" lang="ar">رَمَضَان</span> — চাঁদ দেখার ওপর নির্ভর করে ৯ ফেব্রুয়ারি ২০২৭ থেকে শুরু হতে পারে। ঢাকা অনুযায়ী সেহরি ও ইফতারের সময়।'
+               : '<span class="ar" lang="ar">رَمَضَان</span>. Expected to begin around 9 February 2027, depending on moon sighting. Sehri ends at Fajr and iftar is at Maghrib, calculated for Dhaka.';
+            document.getElementById('ramadanHead').innerHTML = isBn
+               ? '<th>রোজা</th><th>তারিখ</th><th>সেহরির শেষ সময়</th><th>ইফতার</th>'
+               : '<th>Day</th><th>Date</th><th>Sehri ends</th><th>Iftar</th>';
+            ramadan();
+
+            document.getElementById('zakatTitle').textContent = isBn ? 'যাকাত ক্যালকুলেটর' : 'Zakat calculator';
+            document.getElementById('zakatSub').textContent = isBn
+               ? 'এক চন্দ্রবছর ধরে থাকা সম্পদের হিসাব দিন। নিট সম্পদ নিসাব (৬১২.৩৬ গ্রাম রুপা) পরিমাণ হলে ২.৫% যাকাত ফরজ হয়।'
+               : 'Add up what you have held for one lunar year. Zakat is 2.5% once your net wealth reaches the nisab (612.36 g of silver).';
+            document.getElementById('zl7').textContent = isBn ? 'আজকের প্রতি গ্রাম রুপার দাম (টাকা)' : 'Silver price per gram today (BDT)';
+            document.getElementById('z7').placeholder = isBn ? 'যেমন: ১৬০ (বর্তমান বাজার দর লিখুন)' : 'e.g. 160 (enter current local rate)';
+            document.getElementById('zl1').textContent = isBn ? 'নগদ টাকা ও ব্যাংক সঞ্চয় (টাকা)' : 'Cash and savings (BDT)';
+            document.getElementById('zl2').textContent = isBn ? 'স্বর্ণের বর্তমান বাজারমূল্য (টাকা)' : 'Value of gold you own (BDT)';
+            document.getElementById('zl3').textContent = isBn ? 'রুপার বর্তমান বাজারমূল্য (টাকা)' : 'Value of silver you own (BDT)';
+            document.getElementById('zl4').textContent = isBn ? 'ব্যবসায়িক পণ্য ও বিনিয়োগ (টাকা)' : 'Business stock and investments (BDT)';
+            document.getElementById('zl5').textContent = isBn ? 'পাওনা টাকা যা ফেরত পাওয়ার আশা আছে (টাকা)' : 'Money owed to you that you expect back (BDT)';
+            document.getElementById('zl6').textContent = isBn ? 'তাৎক্ষণিক পরিশোধযোগ্য ঋণ (টাকা)' : 'Debts you must pay now (BDT)';
+            document.getElementById('zakatNote').textContent = isBn
+               ? 'এটি একটি প্রাথমিক নির্দেশিকা। বিস্তারিত মাসআলার জন্য আলেমদের পরামর্শ নিন।'
+               : 'This is a simple guide. For personal rulings, consult a trusted scholar.';
+            zc();
+
+            document.getElementById('trkTitle').textContent = isBn ? 'দৈনিক নামাজ ট্র্যাকার' : 'Prayer tracker';
+            document.getElementById('trkSub').textContent = isBn
+               ? 'প্রতি ওয়াক্ত নামাজ আদায়ের পর টিক দিন। এটি আপনার ডিভাইসে সংরক্ষিত থাকবে এবং প্রতিদিন নতুন করে শুরু হবে।'
+               : 'Tick each prayer as you pray. Saved locally on this device and resets daily in Bangladesh time.';
+            P.forEach(function (p, idx) { document.getElementById('tp' + idx).textContent = isBn ? p[2] : p[0] });
+            trkShow();
+
+            document.getElementById('quizTitle').textContent = isBn ? 'ইসলামিক কুইজ' : 'Islam quiz';
+            document.getElementById('quizSub').textContent = isBn ? 'আপনার জ্ঞান যাচাই করতে ৫টি সহজ প্রশ্নের উত্তর দিন।' : 'Five quick questions to test what you know.';
+            qshow();
+
+            document.getElementById('letTitle').textContent = isBn ? 'আরবি বর্ণমালা' : 'Arabic letters';
+            document.getElementById('letSub').textContent = isBn ? 'আরবি ২৮টি হরফ শিখুন। নাম জানতে যেকোনো হরফে ট্যাপ করুন।' : 'Learn the 28 letters of the Arabic alphabet. Tap a letter to see its name.';
+            if (selLetter >= 0) {
+               document.getElementById('ln').textContent = LA[selLetter] + ' — ' + (isBn ? LNB[selLetter] : LN[selLetter]);
+            } else {
+               document.getElementById('ln').textContent = isBn ? 'নাম জানতে যেকোনো হরফে ট্যাপ করুন।' : 'Tap a letter to learn its name.';
+            }
+
+            document.getElementById('progTitle').textContent = isBn ? 'সবার জন্য মসজিদের কার্যক্রম' : 'Programs for everyone';
+            document.getElementById('progSub').textContent = isBn ? 'পরিবার, শিক্ষার্থী ও নওমুসলিমসহ সবার জন্য উন্মুক্ত।' : 'Open to families, students and new Muslims. All are welcome.';
+            document.getElementById('pr1t').textContent = isBn ? 'কুরআন শিক্ষা ক্লাস' : 'Quran classes';
+            document.getElementById('pr1d').textContent = isBn ? 'ফজর ও আসরের পর শিশু ও বড়দের জন্য তাজবীদ ও কুরআন তিলাওয়াত শিক্ষা।' : 'Tajweed and recitation for children and adults, after Fajr and after Asr.';
+            document.getElementById('pr2t').textContent = isBn ? 'জুমার খুতবা' : 'Jumu’ah khutbah';
+            document.getElementById('pr2d').textContent = isBn ? 'শুক্রবার বাংলায় খুতবা এবং আরবি ও ইংরেজি সারসংক্ষেপ।' : 'Friday sermon in Bangla with a short Arabic and English summary.';
+            document.getElementById('pr3t').textContent = isBn ? 'সামাজিক ও মানবিক সেবা' : 'Community care';
+            document.getElementById('pr3d').textContent = isBn ? 'যাকাত ফান্ড, রমজানে ইফতার বিতরণ ও অসহায় পরিবারকে সহায়তা।' : 'Zakat support, iftar meals in Ramadan and help for families in need.';
+            document.getElementById('pillarsBox').innerHTML = isBn
+               ? '<span>কালেমা (শাহাদাহ)</span><span>নামাজ (সালাত)</span><span>যাকাত</span><span>রোজা (সাওম)</span><span>হজ</span>'
+               : '<span>Shahada</span><span>Salah</span><span>Zakat</span><span>Sawm</span><span>Hajj</span>';
+
+            document.getElementById('schedTitle').textContent = isBn ? 'সাপ্তাহিক সময়সূচি' : 'Weekly schedule';
+            document.getElementById('schedSub').textContent = isBn ? 'মসজিদের নিয়মিত সাপ্তাহিক কার্যক্রম।' : 'Regular weekly masjid activities in Dhaka.';
+            renderSched();
+
+            document.getElementById('donTitle').textContent = isBn ? 'মসজিদ ও সমাজের কল্যাণে দান করুন' : 'Give and be part of it';
+            document.getElementById('donSub').textContent = isBn ? 'আপনার অনুদান মসজিদের রক্ষণাবেক্ষণ ও এলাকার অসহায় পরিবারগুলোর সহায়তায় ব্যয় হয়।' : 'Your support keeps the masjid open and helps families in our neighbourhood.';
+            document.getElementById('dn1t').textContent = isBn ? 'সাদাকায়ে জারিয়াহ' : 'Sadaqah jariyah';
+            document.getElementById('dn1d').textContent = isBn ? 'মসজিদের সংস্কার, কার্পেট, আলো ও অজুখানার উন্নয়নে অংশ নিন।' : 'Help with repairs, carpets, lights and the wudu area.';
+            document.getElementById('dn1b').textContent = isBn ? 'সাদাকা দিন' : 'Give sadaqah';
+            document.getElementById('dn2t').textContent = isBn ? 'যাকাত' : 'Zakat';
+            document.getElementById('dn2d').textContent = isBn ? 'আমাদের যাকাত কমিটির মাধ্যমে প্রকৃত হকদারদের কাছে যাকাত পৌঁছে দিন।' : 'Reach families in need through our zakat committee.';
+            document.getElementById('dn2b').textContent = isBn ? 'যাকাত প্রদান করুন' : 'Pay zakat';
+            document.getElementById('dn3t').textContent = isBn ? 'রমজানের ইফতার' : 'Ramadan iftar';
+            document.getElementById('dn3d').textContent = isBn ? 'রোজাদার প্রতিবেশী ও মুসাফিরদের জন্য ইফতারের ব্যবস্থা করুন।' : 'Sponsor iftar meals for fasting neighbours and travellers.';
+            document.getElementById('dn3b').textContent = isBn ? 'ইফতার স্পনসর করুন' : 'Sponsor iftar';
+
+            document.getElementById('faqTitle').textContent = isBn ? 'সাধারণ জিজ্ঞাসা ও উত্তর' : 'New here? Questions answered';
+            document.getElementById('faqSub').textContent = isBn ? 'নতুন দর্শনার্থীদের সাধারণ প্রশ্নগুলোর উত্তর।' : 'Everything a first-time visitor usually asks.';
+            renderFaq();
+
+            document.getElementById('visTitle').textContent = isBn ? 'আমাদের ঠিকানা' : 'Visit us';
+            document.getElementById('visSub').textContent = isBn
+               ? 'রোড ৫, ধানমন্ডি, ঢাকা ১২০৫। আধুনিক অজুখানা, সীমিত পার্কিং এবং মহিলাদের জন্য আলাদা নামাজের ব্যবস্থা রয়েছে।'
+               : 'Road 5, Dhanmondi, Dhaka 1205. Wudu facilities, limited parking, and a separate prayer space for sisters are available.';
+            document.getElementById('visMapBtn').textContent = isBn ? 'গুগল ম্যাপে দেখুন' : 'Open in Google Maps';
+            document.getElementById('visMailBtn').textContent = isBn ? 'মসজিদে যোগাযোগ করুন' : 'Contact masjid';
+            document.getElementById('visSalam').textContent = isBn ? 'আপনার ওপর শান্তি বর্ষিত হোক। মসজিদে সবাইকে স্বাগতম।' : 'Peace be upon you. Everyone is welcome.';
+            document.getElementById('footTxt').textContent = isBn ? '© ২০২৬ আজহার আলী জামে মসজিদ, ঢাকা' : '© 2026 Azhar Ali Jame Masjid, Dhaka';
+         }
+
+         document.getElementById('langBtn').addEventListener('click', function () {
+            isBn = !isBn;
+            applyLang();
+            upd();
+            tick();
+         });
+
+         var mb = document.getElementById('menuBtn'), nv = document.getElementById('mainNav');
+         mb.addEventListener('click', function () { var op = nv.classList.toggle('open'); mb.setAttribute('aria-expanded', op ? 'true' : 'false'); });
+         nv.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { nv.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); }); });
+
+         function tickInit() {
+            var h = '';
+            for (var i = 0; i < 60; i++) { var a = R(i * 6), l = i % 5 ? 3 : 9, s = Math.sin(a), c = Math.cos(a); h += '<line x1="' + (100 + s * 82) + '" y1="' + (100 - c * 82) + '" x2="' + (100 + s * (82 - l)) + '" y2="' + (100 - c * (82 - l)) + '" stroke-width="' + (i % 5 ? 1 : 2.5) + '"/>' }
+            document.getElementById('tk').innerHTML = h;
+         }
+         function tick() {
+            var z = dh();
+            function s(id, a) { document.getElementById(id).setAttribute('transform', 'rotate(' + a + ' 100 100)') }
+            s('hh', (z.h % 12) * 30 + z.m / 2); s('mh', z.m * 6 + z.s / 10); s('sh', z.s * 6);
+            var p = function (n) { return (n < 10 ? '0' : '') + n };
+            var digStr = (z.h % 12 || 12) + ':' + p(z.m) + ':' + p(z.s) + ' ' + (z.h >= 12 ? (isBn ? 'অপরাহ্ণ' : 'PM') : (isBn ? 'পূর্বাহ্ণ' : 'AM'));
+            document.getElementById('dig').textContent = isBn ? bnNum(digStr) : digStr;
+            document.getElementById('dt').textContent = new Intl.DateTimeFormat(isBn ? 'bn-BD' : 'en-GB', { timeZone: 'Asia/Dhaka', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+            try {
+               document.getElementById('hj').textContent = new Intl.DateTimeFormat(isBn ? 'bn-BD-u-ca-islamic-umalqura' : 'en-u-ca-islamic-umalqura', { timeZone: 'Asia/Dhaka', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()) + (isBn ? ' (আনুমানিক)' : ' (approx.)');
+            } catch (x) { }
+            var df = P[NK][3] * 3600 + P[NK][4] * 60 - (z.h * 3600 + z.m * 60 + z.s); if (df <= 0) df += 86400;
+            var hh = Math.floor(df / 3600), mm = p(Math.floor(df % 3600 / 60)), ss = p(df % 60);
+            document.getElementById('cd').textContent = isBn
+               ? (P[NK][2] + ' বাকি ' + bnNum(hh) + ' ঘণ্টা ' + bnNum(mm) + ' মিনিট ' + bnNum(ss) + ' সেকেন্ড')
+               : (P[NK][0] + ' in ' + hh + 'h ' + mm + 'm ' + ss + 's');
+         }
+         var el = document.getElementById("times");
+         el.innerHTML = P.map(function (p, i) { return '<div class="t" data-i="' + i + '"><div class="ar" lang="ar" dir="rtl">' + p[1] + '</div><h3>' + p[0] + '</h3><div class="bn">' + p[2] + '</div><div class="tm">' + f(p[3], p[4]) + '</div></div>' }).join("");
+         function upd() {
+            var z = dh(), n = z.h * 60 + z.m, k = 0; calc(z);
+            document.querySelectorAll('.t').forEach(function (c, j) {
+               c.querySelector('h3').textContent = isBn ? P[j][2] : P[j][0];
+               c.querySelector('.bn').textContent = isBn ? P[j][0] : P[j][2];
+               c.querySelector('.tm').textContent = f(P[j][3], P[j][4]);
+            });
+            for (var i = 0; i < P.length; i++) { if (P[i][3] * 60 + P[i][4] > n) { k = i; break } if (i === P.length - 1) k = 0 }
+            NK = k;
+            document.querySelectorAll('.t').forEach(function (c) { c.classList.toggle('now', +c.dataset.i === k) });
+            document.getElementById("next").innerHTML = isBn
+               ? ('পরবর্তী নামাজ: <b>' + P[k][2] + '</b> (' + f(P[k][3], P[k][4]) + ')')
+               : ('Next prayer: <b>' + P[k][0] + '</b> at ' + f(P[k][3], P[k][4]));
+         }
+
+         var rt = document.documentElement, thBtn = document.getElementById('th');
+         function syncThemeIcon() {
+            var isDark = (rt.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+            thBtn.textContent = isDark ? '☀' : '☾';
+         }
+         thBtn.addEventListener('click', function () {
+            var dk = (rt.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+            rt.dataset.theme = dk ? 'light' : 'dark';
+            syncThemeIcon();
+         });
+         syncThemeIcon();
+
+         addEventListener('scroll', function () { var m = document.documentElement.scrollHeight - innerHeight; document.getElementById('pg').style.transform = 'scaleX(' + (m > 0 ? Math.min(1, scrollY / m) : 0) + ')' }, { passive: true });
+
+         var cb = document.getElementById('cbtn'), cs = document.getElementById('cst');
+         function hd(e) {
+            var h = e.webkitCompassHeading != null ? e.webkitCompassHeading : (e.absolute && e.alpha != null ? 360 - e.alpha : null);
+            if (h == null) return;
+            document.getElementById('nd').setAttribute('transform', 'rotate(' + (br - h) + ' 100 100)');
+            cs.textContent = isBn ? 'কাঁটাটি সোজা উপরের দিকে না আসা পর্যন্ত নিজেকে ঘোরান।' : 'Turn yourself until the needle points straight up.';
+         }
+         cb.addEventListener('click', function () {
+            function go() {
+               addEventListener('deviceorientationabsolute', hd, true);
+               addEventListener('deviceorientation', hd, true);
+               cs.textContent = isBn ? 'কম্পাস সেন্সর খোঁজা হচ্ছে...' : 'Looking for your compass sensor...';
+               setTimeout(function () {
+                  if (cs.textContent.indexOf('Looking') === 0 || cs.textContent.indexOf('কম্পাস সেন্সর') === 0) {
+                     cs.textContent = isBn ? 'কম্পাস সেন্সর পাওয়া যায়নি। উপরের নির্ধারিত দিক অনুসরণ করুন।' : 'No compass sensor found here. Use the fixed direction above.';
+                  }
+               }, 2500);
+            }
+            try {
+               if (window.DeviceOrientationEvent && DeviceOrientationEvent.requestPermission) {
+                  DeviceOrientationEvent.requestPermission().then(function (r) {
+                     if (r === 'granted') go();
+                     else cs.textContent = isBn ? 'অনুমতি দেওয়া হয়নি।' : 'Permission was not given.';
+                  }).catch(function () { cs.textContent = isBn ? 'কম্পাস চালু করা যায়নি।' : 'Could not start the compass.' });
+               } else go();
+            } catch (x) { cs.textContent = isBn ? 'কম্পাস চালু করা যায়নি।' : 'Could not start the compass.'; }
+         });
+
+         applyLang();
+         upd(); setInterval(upd, 30000);
+         tickInit(); tick(); setInterval(tick, 1000);
+         trk();
+
+         if (window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var el = e.target; io.unobserve(el); el.classList.add('in'); setTimeout(function () { el.classList.remove('rv', 'in'); el.style.transitionDelay = '' }, 1200) } }) }, { threshold: .1 });
+            document.querySelectorAll('main section .wrap>*:not(.orn),main section .grid>*,.times>.t,.tools>*,.sched li,.steps li,details').forEach(function (el) { el.classList.add('rv'); el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentNode.children, el) % 6) * 90 + 'ms'; io.observe(el) });
+         }
+      })();
+   </script>
+</body>
+
+</html>
